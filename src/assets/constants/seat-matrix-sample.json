@@ -1,0 +1,39 @@
+{
+  "Institute Name": "Indian Institute of Technology Bhubaneswar",
+  "Program Name": "Civil Engineering (4 Years, Bachelor of Technology)",
+  "Seat Type": "All India",
+  "Seat Pool": [
+    {
+      "Type": "Gender-Neutral",
+      "OPEN": 33,
+      "OPEN-PwD": 2,
+      "GEN-EWS": 8,
+      "GEN-EWS-PwD": 1,
+      "SC": 12,
+      "SC-PwD": 1,
+      "ST": 5,
+      "ST-PwD": 0,
+      "OBC-NCL": 21,
+      "OBC-NCL-PwD": 1,
+      "Total (includes Female Supernumerary)": 84
+    },
+    {
+      "Type": "Female-only (including Supernumerary)",
+      "OPEN": 7,
+      "OPEN-PwD": 1,
+      "GEN-EWS": 2,
+      "GEN-EWS-PwD": 0,
+      "SC": 3,
+      "SC-PwD": 0,
+      "ST": 2,
+      "ST-PwD": 0,
+      "OBC-NCL": 5,
+      "OBC-NCL-PwD": 1,
+      "Total": 21
+    }
+  ],
+  "Program-Total": {
+    "Seat Capacity": 105,
+    "Female Supernumerary": 0
+  }
+}

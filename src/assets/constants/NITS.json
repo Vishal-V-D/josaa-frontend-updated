@@ -1,0 +1,312 @@
+[
+    {
+        "Institute Code": "NITT",
+        "Name": "NIT Tiruchirappalli",
+        "Establishment": 1964,
+        "Tier": "Tier-I",
+        "NIRF 2024": 9,
+        "B.Tech Seats": 785,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.nitt.edu/"
+    },
+    {
+        "Institute Code": "NITK",
+        "Name": "NIT Surathkal",
+        "Establishment": 1960,
+        "Tier": "Tier-I",
+        "NIRF 2024": 17,
+        "B.Tech Seats": 782,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.nitk.ac.in/"
+    },
+    {
+        "Institute Code": "NITRKL",
+        "Name": "NIT Rourkela",
+        "Establishment": 1961,
+        "Tier": "Tier-I",
+        "NIRF 2024": 19,
+        "B.Tech Seats": 747,
+        "B.Tech Programmes": 14,
+        "Website": "https://www.nitrkl.ac.in/"
+    },
+    {
+        "Institute Code": "NITW",
+        "Name": "NIT Warangal",
+        "Establishment": 1959,
+        "Tier": "Tier-II",
+        "NIRF 2024": 21,
+        "B.Tech Seats": 817,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.nitw.ac.in/"
+    },
+    {
+        "Institute Code": "NITC",
+        "Name": "NIT Calicut",
+        "Establishment": 1961,
+        "Tier": "Tier-II",
+        "NIRF 2024": 25,
+        "B.Tech Seats": 909,
+        "B.Tech Programmes": 11,
+        "Website": "https://nitc.ac.in/"
+    },
+    {
+        "Institute Code": "VNIT",
+        "Name": "VNIT Nagpur",
+        "Establishment": 1960,
+        "Tier": "Tier-II",
+        "NIRF 2024": 39,
+        "B.Tech Seats": 871,
+        "B.Tech Programmes": 8,
+        "Website": "https://vnit.ac.in/"
+    },
+    {
+        "Institute Code": "MNIT",
+        "Name": "MNIT Jaipur",
+        "Establishment": 1963,
+        "Tier": "Tier-II",
+        "NIRF 2024": 43,
+        "B.Tech Seats": 677,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.mnit.ac.in/"
+    },
+    {
+        "Institute Code": "NITKKR",
+        "Name": "NIT Kurukshetra",
+        "Establishment": 1963,
+        "Tier": "Tier-III",
+        "NIRF 2024": 81,
+        "B.Tech Seats": 862,
+        "B.Tech Programmes": 7,
+        "Website": "https://nitkkr.ac.in/"
+    },
+    {
+        "Institute Code": "NITS",
+        "Name": "NIT Silchar",
+        "Establishment": 1967,
+        "Tier": "Tier-II",
+        "NIRF 2024": 40,
+        "B.Tech Seats": 688,
+        "B.Tech Programmes": 6,
+        "Website": "https://www.nits.ac.in/"
+    },
+    {
+        "Institute Code": "NITDGP",
+        "Name": "NIT Durgapur",
+        "Establishment": 1960,
+        "Tier": "Tier-II",
+        "NIRF 2024": 44,
+        "B.Tech Seats": 700,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.nitdgp.ac.in/"
+    },
+    {
+        "Institute Code": "MNNIT",
+        "Name": "MNNIT Allahabad",
+        "Establishment": 1961,
+        "Tier": "Tier-III",
+        "NIRF 2024": 60,
+        "B.Tech Seats": 878,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.mnnit.ac.in/"
+    },
+    {
+        "Institute Code": "NITJ",
+        "Name": "NIT Jalandhar",
+        "Establishment": 1987,
+        "Tier": "Tier-III",
+        "NIRF 2024": 58,
+        "B.Tech Seats": 807,
+        "B.Tech Programmes": 11,
+        "Website": "https://www.nitj.ac.in/"
+    },
+    {
+        "Institute Code": "SVNIT",
+        "Name": "SVNIT Surat",
+        "Establishment": 1961,
+        "Tier": "Tier-III",
+        "NIRF 2024": 59,
+        "B.Tech Seats": 719,
+        "B.Tech Programmes": 6,
+        "Website": "https://www.svnit.ac.in/"
+    },
+    {
+        "Institute Code": "NITM",
+        "Name": "NIT Meghalaya",
+        "Establishment": 2010,
+        "Tier": "Tier-III",
+        "NIRF 2024": 72,
+        "B.Tech Seats": 152,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitmeghalaya.in/"
+    },
+    {
+        "Institute Code": "MANIT",
+        "Name": "MANIT Bhopal",
+        "Establishment": 1960,
+        "Tier": "Tier-III",
+        "NIRF 2024": 72,
+        "B.Tech Seats": 868,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.manit.ac.in/"
+    },
+    {
+        "Institute Code": "NITRR",
+        "Name": "NIT Raipur",
+        "Establishment": 1956,
+        "Tier": "Tier-III",
+        "NIRF 2024": 71,
+        "B.Tech Seats": 913,
+        "B.Tech Programmes": 11,
+        "Website": "https://www.nitrr.ac.in/"
+    },
+    {
+        "Institute Code": "NITA",
+        "Name": "NIT Agartala",
+        "Establishment": 1965,
+        "Tier": "Tier-III",
+        "NIRF 2024": 82,
+        "B.Tech Seats": 797,
+        "B.Tech Programmes": 10,
+        "Website": "https://www.nita.ac.in/"
+    },
+    {
+        "Institute Code": "NITG",
+        "Name": "NIT Goa",
+        "Establishment": 2010,
+        "Tier": "Tier-III",
+        "NIRF 2024": 90,
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.nitgoa.ac.in/"
+    },
+    {
+        "Institute Code": "NITJSR",
+        "Name": "NIT Jamshedpur",
+        "Establishment": 1960,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 657,
+        "B.Tech Programmes": 7,
+        "Website": "https://www.nitjsr.ac.in/"
+    },
+    {
+        "Institute Code": "NITP",
+        "Name": "NIT Patna",
+        "Establishment": 1886,
+        "Tier": "Tier-III",
+        "NIRF 2024": 55,
+        "B.Tech Seats": 582,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitp.ac.in/"
+    },
+    {
+        "Institute Code": "NITH",
+        "Name": "NIT Hamirpur",
+        "Establishment": 1986,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 522,
+        "B.Tech Programmes": 7,
+        "Website": "https://www.nith.ac.in/"
+    },
+    {
+        "Institute Code": "NITUK",
+        "Name": "NIT Uttarakhand",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nituk.ac.in/"
+    },
+    {
+        "Institute Code": "NITPY",
+        "Name": "NIT Puducherry",
+        "Establishment": 2010,
+        "Tier": "Tier-III",
+        "NIRF 2024": 97,
+        "B.Tech Seats": 245,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitpy.ac.in/"
+    },
+    {
+        "Institute Code": "NITMN",
+        "Name": "NIT Manipur",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitmanipur.ac.in/"
+    },
+    {
+        "Institute Code": "NITAP",
+        "Name": "NIT Arunachal Pradesh",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 190,
+        "B.Tech Programmes": 7,
+        "Website": "https://www.nitap.ac.in/"
+    },
+    {
+        "Institute Code": "NITSRI",
+        "Name": "NIT Srinagar",
+        "Establishment": 1960,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 672,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.nitsri.ac.in/"
+    },
+    {
+        "Institute Code": "NITD",
+        "Name": "NIT Delhi",
+        "Establishment": 2010,
+        "Tier": "Tier-II",
+        "NIRF 2024": 45,
+        "B.Tech Seats": 182,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.nitdelhi.ac.in/"
+    },
+    {
+        "Institute Code": "NITMZ",
+        "Name": "NIT Mizoram",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitmz.ac.in/"
+    },
+    {
+        "Institute Code": "NITN",
+        "Name": "NIT Nagaland",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 6,
+        "Website": "https://www.nitnagaland.ac.in/"
+    },
+    {
+        "Institute Code": "NITSKM",
+        "Name": "NIT Sikkim",
+        "Establishment": 2010,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 204,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.nitsikkim.ac.in/"
+    },
+    {
+        "Institute Code": "NITANP",
+        "Name": "NIT Andhra Pradesh",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 487,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.nitandhra.ac.in/"
+    }
+]

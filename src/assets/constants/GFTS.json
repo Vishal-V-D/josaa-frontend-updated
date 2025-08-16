@@ -1,0 +1,322 @@
+[
+  {
+    "Institute Code": "G01",
+    "Name": "Assam University",
+    "Establishment": 1994,
+    "Tier": "III",
+    "NIRF 2024": "101-150 (Overall)",
+    "B.Tech Seats": 168,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.aus.ac.in/"
+  },
+  {
+    "Institute Code": "G02",
+    "Name": "Birla Institute of Technology, Mesra, Ranchi",
+    "Establishment": 1955,
+    "Tier": "I",
+    "NIRF 2024": "48 (Engineering)",
+    "B.Tech Seats": 1029,
+    "B.Tech Programmes": 30,
+    "Website": "https://www.bitmesra.ac.in/"
+  },
+  {
+    "Institute Code": "G03",
+    "Name": "Gurukula Kangri Vishwavidyalaya, Haridwar",
+    "Establishment": 1902,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 460,
+    "B.Tech Programmes": 4,
+    "Website": "https://www.gkv.ac.in/"
+  },
+  {
+    "Institute Code": "G04",
+    "Name": "Indian Institute of Carpet Technology, Bhadohi",
+    "Establishment": 2001,
+    "Tier": "IV",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 33,
+    "B.Tech Programmes": 1,
+    "Website": "https://www.iict.ac.in/"
+  },
+  {
+    "Institute Code": "G05",
+    "Name": "Institute of Infrastructure, Technology, Research and Management-Ahmedabad",
+    "Establishment": 2013,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 114,
+    "B.Tech Programmes": 3,
+    "Website": "https://iitram.ac.in/"
+  },
+  {
+    "Institute Code": "G06",
+    "Name": "Institute of Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur",
+    "Establishment": 1983,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 500,
+    "B.Tech Programmes": 7,
+    "Website": "https://www.ggu.ac.in/"
+  },
+  {
+    "Institute Code": "G07",
+    "Name": "J.K. Institute of Applied Physics & Technology, University of Allahabad",
+    "Establishment": 1956,
+    "Tier": "IV",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 112,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.jkinstitute.ac.in/"
+  },
+  {
+    "Institute Code": "G08",
+    "Name": "National Institute of Foundry & Forge Technology, Hatia, Ranchi",
+    "Establishment": 1966,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 210,
+    "B.Tech Programmes": 3,
+    "Website": "https://niamt.ac.in/"
+  },
+  {
+    "Institute Code": "G09",
+    "Name": "Sant Longowal Institute of Engineering and Technology",
+    "Establishment": 1989,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 311,
+    "B.Tech Programmes": 7,
+    "Website": "https://www.sliet.ac.in/"
+  },
+  {
+    "Institute Code": "G10",
+    "Name": "Mizoram University, Aizawl",
+    "Establishment": 2001,
+    "Tier": "II",
+    "NIRF 2024": "76 (University)",
+    "B.Tech Seats": 102,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.mzu.edu.in/"
+  },
+  {
+    "Institute Code": "G11",
+    "Name": "School of Engineering, Tezpur University, Napaam, Tezpur",
+    "Establishment": 1994,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 145,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.tezu.ernet.in/"
+  },
+  {
+    "Institute Code": "G12",
+    "Name": "School of Planning & Architecture, Bhopal",
+    "Establishment": 2008,
+    "Tier": "II",
+    "NIRF 2024": "13 (Architecture)",
+    "B.Tech Seats": 132,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.spab.ac.in/"
+  },
+  {
+    "Institute Code": "G13",
+    "Name": "School of Planning & Architecture, New Delhi",
+    "Establishment": 1941,
+    "Tier": "I",
+    "NIRF 2024": "4 (Architecture)",
+    "B.Tech Seats": 175,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.spa.ac.in/"
+  },
+  {
+    "Institute Code": "G14",
+    "Name": "School of Planning & Architecture, Vijayawada",
+    "Establishment": 2008,
+    "Tier": "II",
+    "NIRF 2024": "11 (Architecture)",
+    "B.Tech Seats": 132,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.spav.ac.in/"
+  },
+  {
+    "Institute Code": "G15",
+    "Name": "Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir",
+    "Establishment": 1999,
+    "Tier": "III",
+    "NIRF 2024": "100 (University)",
+    "B.Tech Seats": 195,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.smvdu.ac.in/"
+  },
+  {
+    "Institute Code": "G16",
+    "Name": "HNB Garhwal University Srinagar (Garhwal)",
+    "Establishment": 1973,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 95,
+    "B.Tech Programmes": 5,
+    "Website": "https://www.hnbgu.ac.in/"
+  },
+  {
+    "Institute Code": "G17",
+    "Name": "International Institute of Information Technology, Naya Raipur",
+    "Establishment": 2015,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 63,
+    "B.Tech Programmes": 3,
+    "Website": "https://iiitnr.ac.in/"
+  },
+  {
+    "Institute Code": "G18",
+    "Name": "University of Hyderabad",
+    "Establishment": 1974,
+    "Tier": "I",
+    "NIRF 2024": "10 (University)",
+    "B.Tech Seats": 30,
+    "B.Tech Programmes": 1,
+    "Website": "https://www.uohyd.ac.in/"
+  },
+  {
+    "Institute Code": "G19",
+    "Name": "Punjab Engineering College, Chandigarh",
+    "Establishment": 1921,
+    "Tier": "II",
+    "NIRF 2024": "80 (Engineering)",
+    "B.Tech Seats": 703,
+    "B.Tech Programmes": 16,
+    "Website": "https://pec.ac.in/"
+  },
+  {
+    "Institute Code": "G20",
+    "Name": "Jawaharlal Nehru University, Delhi",
+    "Establishment": 1969,
+    "Tier": "I",
+    "NIRF 2024": "2 (University)",
+    "B.Tech Seats": 126,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.jnu.ac.in/"
+  },
+  {
+    "Institute Code": "G21",
+    "Name": "International Institute of Information Technology, Bhubaneswar",
+    "Establishment": 2006,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 165,
+    "B.Tech Programmes": 5,
+    "Website": "https://iiit-bh.ac.in/"
+  },
+  {
+    "Institute Code": "G22",
+    "Name": "Central Institute of Technology Kokrajhar, Assam",
+    "Establishment": 2006,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 20,
+    "B.Tech Programmes": 5,
+    "Website": "https://www.cit.ac.in/"
+  },
+  {
+    "Institute Code": "G23",
+    "Name": "Pondicherry Engineering College, Puducherry",
+    "Establishment": 1985,
+    "Tier": "II",
+    "NIRF 2024": "151-200 (Engineering)",
+    "B.Tech Seats": 318,
+    "B.Tech Programmes": 18,
+    "Website": "https://www.pec.edu.in/"
+  },
+  {
+    "Institute Code": "G24",
+    "Name": "Ghani Khan Choudhury Institute of Engineering and Technology, Malda, West Bengal",
+    "Establishment": 2010,
+    "Tier": "IV",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 95,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.gkciet.ac.in/"
+  },
+  {
+    "Institute Code": "G25",
+    "Name": "Central University of Rajasthan, Rajasthan",
+    "Establishment": 2009,
+    "Tier": "II",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 90,
+    "B.Tech Programmes": 3,
+    "Website": "https://www.curaj.ac.in/"
+  },
+  {
+    "Institute Code": "G26",
+    "Name": "National Institute of Food Technology Entrepreneurship and Management, Sonepat, Haryana",
+    "Establishment": 2012,
+    "Tier": "III",
+    "NIRF 2024": "38 (University)",
+    "B.Tech Seats": 180,
+    "B.Tech Programmes": 1,
+    "Website": "https://www.niftem.ac.in/"
+  },
+  {
+    "Institute Code": "G27",
+    "Name": "Indian Institute of Food Processing Technology, Thanjavur, Tamil Nadu",
+    "Establishment": 2010,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 90,
+    "B.Tech Programmes": 1,
+    "Website": "https://iifpt.edu.in/"
+  },
+  {
+    "Institute Code": "G28",
+    "Name": "North Eastern Regional Institute of Science and Technology, Nirjuli, Itanagar, Arunachal Pradesh",
+    "Establishment": 1984,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 16,
+    "B.Tech Programmes": 6,
+    "Website": "https://www.nerist.ac.in/"
+  },
+  {
+    "Institute Code": "G29",
+    "Name": "Indian Institute of Handloom Technology (IIHT), Varanasi",
+    "Establishment": 1956,
+    "Tier": "IV",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 33,
+    "B.Tech Programmes": 1,
+    "Website": "https://www.iihtvaranasi.ac.in/"
+  },
+  {
+    "Institute Code": "G30",
+    "Name": "Chhattisgarh Swami Vivekananda Technical University (CSVTU), Bhilai",
+    "Establishment": 2005,
+    "Tier": "III",
+    "NIRF 2024": "NA",
+    "B.Tech Seats": 90,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.csvtu.ac.in/"
+  },
+  {
+    "Institute Code": "G31",
+    "Name": "Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar",
+    "Establishment": 2018,
+    "Tier": "I",
+    "NIRF 2024": "23 (University)",
+    "B.Tech Seats": 66,
+    "B.Tech Programmes": 2,
+    "Website": "https://www.ictmumbai.edu.in/"
+  },
+  {
+    "Institute Code": "G32",
+    "Name": "North-Eastern Hill University, Shillong",
+    "Establishment": 1973,
+    "Tier": "II",
+    "NIRF 2024": "75 (University)",
+    "B.Tech Seats": 80,
+    "B.Tech Programmes": 4,
+    "Website": "https://www.nehu.ac.in/"
+  }
+]

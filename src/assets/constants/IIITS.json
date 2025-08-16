@@ -1,0 +1,282 @@
+[
+    {
+        "Institute Code": "IIITH",
+        "Name": "IIIT Hyderabad",
+        "Establishment": 1998,
+        "Tier": "Tier-I",
+        "NIRF 2024": 62,
+        "B.Tech Seats": 130,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiit.ac.in/"
+    },
+    {
+        "Institute Code": "ABVIIITM",
+        "Name": "ABV IIIT Gwalior",
+        "Establishment": 1997,
+        "Tier": "Tier-II",
+        "NIRF 2024": 78,
+        "B.Tech Seats": 248,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.iiitm.ac.in/"
+    },
+    {
+        "Institute Code": "IIITB",
+        "Name": "IIIT Bangalore",
+        "Establishment": 1999,
+        "Tier": "Tier-I",
+        "NIRF 2024": 81,
+        "B.Tech Seats": "NA",
+        "B.Tech Programmes": "NA",
+        "Website": "https://www.iiitb.ac.in/"
+    },
+    {
+        "Institute Code": "IIITG",
+        "Name": "IIIT Guwahati",
+        "Establishment": 2013,
+        "Tier": "Tier-III",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 200,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiitg.ac.in/"
+    },
+    {
+        "Institute Code": "IIITDMJ",
+        "Name": "PDPM IIITDM Jabalpur",
+        "Establishment": 2005,
+        "Tier": "Tier-II",
+        "NIRF 2024": 82,
+        "B.Tech Seats": 300,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.iiitdmj.ac.in/"
+    },
+    {
+        "Institute Code": "IIITA",
+        "Name": "IIIT Allahabad",
+        "Establishment": 1999,
+        "Tier": "Tier-II",
+        "NIRF 2024": 93,
+        "B.Tech Seats": 300,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiita.ac.in/"
+    },
+    {
+        "Institute Code": "IIITDM",
+        "Name": "IIITDM Kanchipuram",
+        "Establishment": 2007,
+        "Tier": "Tier-III",
+        "NIRF 2024": 184,
+        "B.Tech Seats": 420,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.iiitdm.ac.in/"
+    },
+    {
+        "Institute Code": "IIITBH",
+        "Name": "IIIT Bhubaneswar",
+        "Establishment": 2006,
+        "Tier": "Tier-III",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": "NA",
+        "B.Tech Programmes": 5,
+        "Website": "https://iiit-bh.ac.in/"
+    },
+    {
+        "Institute Code": "IIITP",
+        "Name": "IIIT Pune",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiitp.ac.in/"
+    },
+    {
+        "Institute Code": "IIITK",
+        "Name": "IIIT Kota",
+        "Establishment": 2013,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitkota.ac.in/"
+    },
+    {
+        "Institute Code": "IIITS",
+        "Name": "IIIT Sri City",
+        "Establishment": 2013,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 270,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiits.ac.in/"
+    },
+    {
+        "Institute Code": "IIITV",
+        "Name": "IIIT Vadodara",
+        "Establishment": 2013,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 200,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiitvadodara.ac.in/"
+    },
+    {
+        "Institute Code": "IIITN",
+        "Name": "IIIT Nagpur",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 110,
+        "B.Tech Programmes": 2,
+        "Website": "https://www.iiitn.ac.in/"
+    },
+    {
+        "Institute Code": "IIITKLY",
+        "Name": "IIIT Kalyani",
+        "Establishment": 2014,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 130,
+        "B.Tech Programmes": 1,
+        "Website": "https://iiitkalyani.edu.in/"
+    },
+    {
+        "Institute Code": "IIITL",
+        "Name": "IIIT Lucknow",
+        "Establishment": 2015,
+        "Tier": "Tier-III",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 75,
+        "B.Tech Programmes": 1,
+        "Website": "https://iiitl.ac.in/"
+    },
+    {
+        "Institute Code": "IIITDWD",
+        "Name": "IIIT Dharwad",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitdwd.ac.in/"
+    },
+    {
+        "Institute Code": "IIITBGH",
+        "Name": "IIIT Bhagalpur",
+        "Establishment": 2017,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 3,
+        "Website": "https://iiitbh.ac.in/"
+    },
+    {
+        "Institute Code": "IIITBPL",
+        "Name": "IIIT Bhopal",
+        "Establishment": 2017,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 3,
+        "Website": "https://iiitbhopal.ac.in/"
+    },
+    {
+        "Institute Code": "IIITKTM",
+        "Name": "IIIT Kottayam",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 90,
+        "B.Tech Programmes": 1,
+        "Website": "https://iiitkottayam.ac.in/"
+    },
+    {
+        "Institute Code": "IIITR",
+        "Name": "IIIT Ranchi",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitranchi.ac.in/"
+    },
+    {
+        "Institute Code": "IIITU",
+        "Name": "IIIT Una",
+        "Establishment": 2014,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 160,
+        "B.Tech Programmes": 3,
+        "Website": "https://iiitu.ac.in/"
+    },
+    {
+        "Institute Code": "IIITSUR",
+        "Name": "IIIT Surat",
+        "Establishment": 2017,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitsurat.ac.in/"
+    },
+    {
+        "Institute Code": "IIITM",
+        "Name": "IIIT Manipur",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 100,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitmanipur.ac.in/"
+    },
+    {
+        "Institute Code": "IIITK",
+        "Name": "IIITDM Kurnool",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 3,
+        "Website": "https://iiitk.ac.in/"
+    },
+    {
+        "Institute Code": "IIITT",
+        "Name": "IIIT Tiruchirappalli",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 60,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitt.ac.in/"
+    },
+    {
+        "Institute Code": "IIITS",
+        "Name": "IIIT Sonepat",
+        "Establishment": 2014,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 90,
+        "B.Tech Programmes": 2,
+        "Website": "https://iiitsonepat.ac.in/"
+    },
+    {
+        "Institute Code": "IIITAG",
+        "Name": "IIIT Agartala",
+        "Establishment": 2018,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": "NA",
+        "B.Tech Programmes": "NA",
+        "Website": "https://iiitag.ac.in/"
+    },
+    {
+        "Institute Code": "NA",
+        "Name": "IIIT Karnataka",
+        "Establishment": "NA",
+        "Tier": "NA",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": "NA",
+        "B.Tech Programmes": "NA",
+        "Website": "NA"
+    }
+]

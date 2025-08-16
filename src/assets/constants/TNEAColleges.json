@@ -1,0 +1,3963 @@
+[
+ {
+  "College Code": 1,
+  "Name": "University Departments of Anna University - CEGCampus",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "NIRF": 14,
+  "Governance": "University",
+  "Full Data": "University Departments of Anna University  Chennai - CEGCampus  Sardar Patel Road  Guindy  Chennai 600 025",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2,
+  "Name": "University Departments of Anna University - ACTCampus",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "NIRF": 14,
+  "Governance": "University",
+  "Full Data": "University Departments of Anna University  Chennai - ACTCampus  Sardar Patel Road  Guindy  Chennai 600 025",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3,
+  "Name": "School of Architecture and Planning, Anna University",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "NIRF": 14,
+  "Governance": "University",
+  "Full Data": "School of Architecture and Planning  Anna University Chennai600025",
+  "Type": "Government"
+ },
+ {
+  "College Code": 4,
+  "Name": "University Departments of Anna University, Chennai - MITCampus",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "NIRF": 14,
+  "Governance": "University",
+  "Full Data": "University Departments of Anna University  Chennai - MITCampus  Chrompet  Tambaram Taluk  Chengalpattu District 600044",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5,
+  "Name": "Annamalai University Faculty of Engineering and Technology",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "NIRF": "151-200",
+  "Governance": "University",
+  "Full Data": "Annamalai University Faculty of Engineering and TechnologyAnnamalai nagar Cuddalore",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1013,
+  "Name": "University College of Engineering",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Villupuram  KakuppamVillupuram District 605103",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1014,
+  "Name": "University College of Engineering, Tindivanam",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Tindivanam  MelpakkamTindivanam  Villupuram District 604001",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1015,
+  "Name": "University College of Engineering, Arni",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Arni  Arni to DevikapuramRoad  Thatchur  Arni  Thiruvannamalai District 632326",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1026,
+  "Name": "University College of Engineering, Kancheepuram",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Kancheepuram  PonnerikaraiCampus  NH4  Chennai-Bangalore Highway  Karaipettai Village &Post  Kancheepuram District 631552",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1101,
+  "Name": "Aalim Muhammed Salegh College of Engineering",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Aalim Muhammed Salegh College of Engineering, NizaraEducational Campus Muthapudupet, Avadi - IAF, Chennai-600055.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1102,
+  "Name": "Bhajarang Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Bhajarang Engineering College, Ayathur Village, Veppampattu(R.S), Thiruvallur dist-602024.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1106,
+  "Name": "Jaya Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jaya Engineering College, Prakash Nagar, Thiruninravur,Thiruvallur District, Chennai-602024.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1107,
+  "Name": "Jaya Institute of Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jaya Institute of Technology, Kanchipadi, Thiruvallur-ThiruthaniNH Road, Thiruvallur Taluk & District-631204.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1110,
+  "Name": "Prathyusha Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Prathyusha Engineering College (Autonomous), Poonamallee-Tiruvallur High Road, Aranvoyalkuppam, Tiruvallur-602025.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1112,
+  "Name": "R.M.D. Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "R.M.D. Engineering College (Autonomous), R.S.M. Nagar,Gummidipoondi Taluk, Kavaraipettai,  Thiruvallur-601206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1113,
+  "Name": "R.M.K. Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "R.M.K. Engineering College (Autonomous), R.S.M. Nagar,Kavaraipettai, Gummidipoondi Taluk, Thiruvallur-601206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1114,
+  "Name": "S.A. Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "S.A. Engineering College (Autonomous), Poonamallee- AvadiRoad, Thiruverkadu Post, Tiruvallur, Chennai-600077.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1115,
+  "Name": "SriRam Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "SriRam Engineering College, Perumalpattu, Veppampattu R.S.,Tiruvallur District, Chennai-602024.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1116,
+  "Name": "Sri Venkateswara College of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Venkateswara College of Engineering and Technology,Thirupachur, Thiruvallur Taluk & District-631203.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1118,
+  "Name": "Vel Tech Multi Tech Dr Rangarajan Dr Sakunthala Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Vel Tech Multi Tech Dr Rangarajan Dr Sakunthala EngineeringCollege (Autonomous), 42, Veltech Road, Avadi, Morai,Thiruvallur-600062.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1120,
+  "Name": "Velammal Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Velammal Engineering College (Autonomous), Velammal Nagar,Ambattur-Redhills Road, Surapet, Thiruvallur, Chennai-600066.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1121,
+  "Name": "Sri Venkateswara Institute of Science and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Venkateswara Institute of Science and Technology,Kolundhalur, Thiruvallur Taluk & District-631203.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1122,
+  "Name": "Vel Tech High Tech Dr.Rangarajan Dr.Sakunthala Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Vel Tech High Tech Dr.Rangarajan Dr.Sakunthala EngineeringCollege (Autonomous), No. 60, Veltech Road, Avadi, Morai,Thiruvallur-600062.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1123,
+  "Name": "Gojan School of Business and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Gojan School of Business and Technology, 80-Feet Road,Edapalayam, Red Hills, Thiruvallur, Chennai-600052.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1124,
+  "Name": "SAMS College of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "SAMS College of Engineering and Technology, 82,Panapakkam,Tirupathi Road, Uthukottai Taluk, Thiruvallur District-601102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1125,
+  "Name": "PMR Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "PMR Engineering College, Adayalampattu, Tiruvallur, Chennai-600095.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1126,
+  "Name": "JNN Institute of Engineering",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "JNN Institute of Engineering (Autonomous), Ushaa Garden, 90,Kannigaipair Village, Uthukottai Taluk, Thiruvallur-601102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1127,
+  "Name": "St. Peter's College of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "St. Peter's College of Engineering and Technology, College Road,Avadi Taluk, Thiruvallur District, Chennai-600054.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1128,
+  "Name": "R.M.K. College of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "R.M.K. College of Engineering and Technology (Autonomous),R.S.M. Nagar, Puduvoyal, Gummidipoondi Taluk, ThiruvallurDistrict-601206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1133,
+  "Name": "Annai Veilankannis College of Engineering",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Annai Veilankannis College of Engineering, 33 Gandhi Road,Nedungundram, Chennai-600048.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1137,
+  "Name": "Annai Mira College of Engineering and Technology",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Annai Mira College of Engineering and Technology, ArappakkamVillage, Arcot Road, Walaja Taluk, Vellore District-632517.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1140,
+  "Name": "Jeppiaar Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Jeppiaar Institute of Technology (Autonomous), Jeppiaar Nagar,Kunnam Village,Sriperumbudur Taluk, Kanchipuram-631604.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1149,
+  "Name": "St. Joseph's Institute of Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "St. Joseph's Institute of Technology (Autonomous), JeppiaarNagar, Old Mamallapuram Road, Kanchipuram, Chennai-600119.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1150,
+  "Name": "Sri Jayaram Institute of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Jayaram Institute of Engineering and Technology, 51N,Elavur, 58 N Natham Village,Gumudipoondi Taluk, ThiruvallurDistrict-601201.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1202,
+  "Name": "DMI College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "DMI College of Engineering (Autonomous), St.Joseph'sTown,Mevalurkuppam B Village, Nazarethpet Post, Palanchur,Kanchipuram, Chennai-600123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1207,
+  "Name": "Kings Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Kings Engineering College, Irungattukottai, Opp. Hyundai CarCompany, Sriperumbudur, Kanchipuram-602117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1209,
+  "Name": "Pallavan College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Pallavan College of Engineering, Thimmasamudram,Kanchipuram -631502.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1210,
+  "Name": "Panimalar Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Panimalar Engineering College (Autonomous), Bangalore TrunkRoad, NazarathPet, Varadharajapuram, Poonamallee,Thiruvallur (DT), Chennai-600123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1211,
+  "Name": "Rajalakshmi Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Rajalakshmi Engineering College  (Autonomous), RajalakshmiNagar, Thandalam, Kanchipuram, Chennai-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1212,
+  "Name": "Rajiv Gandhi College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Rajiv Gandhi College of Engineering, Nemili Village,Sriperumbudur, Kanchipuram-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1213,
+  "Name": "S K R Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "S K R Engineering College, Agarmel, Poonamallaee, Thiruvallur,Chennai-600123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1216,
+  "Name": "Saveetha Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Saveetha Engineering College (Autonomous), Saveetha Nagar,Thandalam Post, Sriperumbudur Taluk, Kancheepuram District-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1217,
+  "Name": "Sree Sastha Institute of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sree Sastha Institute of Engineering and Technology, Chennai-Bangalore Highway, Chembarambakkam, Thiruvallur District,Chennai-600123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1218,
+  "Name": "Sri Muthukumaran Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Muthukumaran Institute of Technology, ChikkarayapuramNear Mangadu, Kanchipuram, Chennai-600069.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1219,
+  "Name": "Sri Venkateswara College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Venkateswara College of Engineering (Autonomous), PostBag No.3, Pennalur, Sriperumbudur, Kanchipuram-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1221,
+  "Name": "Jaya College of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jaya College of Engineering and Technology, Poonamallee ByPass Road, Parivakkam, Chennai, Thiruvallur-600056.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1222,
+  "Name": "P.B. College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "P.B. College of Engineering, Chennai-Bangalore High Way,Irungkattukottai, Sriperumbudur Taluk, Kancheepuram District,Chennai -602117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1225,
+  "Name": "Loyola Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Loyola Institute of Technology, Palanchur, Mevalurkuppam, Bvillage, Nazarathpet Post, Sriperumpudur Taluk, KanchipuramDistrict, Chennai-600123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1226,
+  "Name": "P.T.Lee Chengalvaraya Naicker College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "P.T.Lee Chengalvaraya Naicker College of Engineering andTechnology, Oovery, Veliyur Post, Kanchipuram District-631502.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1228,
+  "Name": "Alpha College of Engineering",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Alpha College of Engineering, No.34, Udayavar Kovil Street,Thirumazhisai, Chennai-600124.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1229,
+  "Name": "Indira Institute of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Indira Institute of Engineering and Technology, No.1, V.G.RNagar, V.G.R Gardens, Pandur, Thiruvallur -631203.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1230,
+  "Name": "Apollo Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Apollo Engineering College, Mevaloorkuppam Valarpuram Post,Sriperumbudur Taluk, Kanchipuram District-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1232,
+  "Name": "ARM College of Engineering and Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "ARM College of Engineering and Technology,Sattamangalam,Maraimalainagar Post, Chengalpattu Taluk,Kanchipuram Dist-603209.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1233,
+  "Name": "Adhi College of Engineering and Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Adhi College of Engineering and Technology, No. 6, Munu  AdhiNagar, Sankarapuram, Puliambakkam Post, Near WallajabadKancheepuram-631605.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1235,
+  "Name": "Jei Mathaajee College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jei Mathaajee College of Engineering, No.124,Vishakandikuppam Village, Siruvakkam Post, Kanchipuram-631552.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1237,
+  "Name": "Velammal Institute of Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Velammal Institute of Technology, Chennai - Kolkatta Highway,Pancheeti Village, Ponneri Taluk, Thiruvallur District-601204.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1238,
+  "Name": "GRT Institute of Engineering and Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "GRT Institute of Engineering and Technology, GRT MahalakshmiNagar, Chennai-Tirupathi Highway, Tiruttani, Thiruvallur-631209.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1241,
+  "Name": "T.J.S. Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "T.J.S. Engineering College, Peruvoyal, NearKavaraipettai,Gummidipoondi Taluk,Thiruvallur District-601206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1243,
+  "Name": "Madha Institute of Engineering and Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Madha Institute of Engineering and Technology, IrandaamKattalai, Sadhananthapuram, Thandalam post, Chennai-600122.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1301,
+  "Name": "Mohamed Sathak A J College of Engineering",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Mohamed Sathak A J College of Engineering (Autonomous), #34,Rajiv Gandhi Road(OMR), IT Highway, Siruseri, Egattur, Chennai-603103.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1303,
+  "Name": "Anand Institute of Higher Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Anand Institute of Higher Technology, Kalasalingam Nagar, OldMahabalipuram Road, Kazhipattur Village, Chengalpattu Taluk,Kancheepuram District-603103.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1304,
+  "Name": "Easwari Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Easwari Engineering College (Autonomous), Bharathi Salai,Ramapuram, Chennai-600089.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1306,
+  "Name": "Jeppiaar Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jeppiaar Engineering College, Jeppiaar Nagar, OldMammallapuram Road, Kanchipuram, Chennai-600119.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1307,
+  "Name": "Jerusalem College of Engineering",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Jerusalem College of Engineering (Autonomous), Velachery-Tambaram Main Road,Narayanapuram, Pallikkaranai,Chennai-600100.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1309,
+  "Name": "Meenakshi Sundararajan Engineering College",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Meenakshi Sundararajan Engineering College (Autonomous),C\/O I.I.E.T Society No.363, Arcot Road, Kodambakkam, Chennai-600024.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1310,
+  "Name": "Misrimal Navajee Munoth Jain Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Misrimal Navajee Munoth Jain Engineering College, GuruMarudhar Kesari Building, Jyothi Nagar, Thorapakkam, Chennai-600097.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1311,
+  "Name": "KCG college of Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "KCG college of Technology (Autonomous), Rajiv Gandhi Salai,Karapakkam, Chennai-600097.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1315,
+  "Name": "Sri Sivasubramaniya Nadar College of Engineering",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "NIRF": 46,
+  "Governance": "Autonomous",
+  "Full Data": "Sri Sivasubramaniya Nadar College of Engineering(Autonomous), Rajiv Gandhi Salai (OMR),Kalavakkam,Kanchipuram District-603110.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1316,
+  "Name": "Agni College of Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "Agni College of Technology (Autonomous), Thalambur Off.RajivGandhi Salai, Chengalpattu Taluk, Kancheepuram District-603103.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1317,
+  "Name": "St. Joseph's College of Engineering",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "St. Joseph's College of Engineering (Autonomous), JeppiaarNagar, Old Mamallapuram Road, Kanchipuram, Chennai-600119.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1318,
+  "Name": "T.J. Institute of Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "T.J. Institute of Technology, Rajiv Gandhi Salai, Karapakkam,Chennai-600097.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1319,
+  "Name": "Thangavelu Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Thangavelu Engineering College, Rajiv Gandhi Salai, Karapakkam,Chennai-600097.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1321,
+  "Name": "Central Institute of Petrochemicals Engineering and Technology (Formerly Central Institute of Plastics Engineering and Technology) (CIPET)",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Central Institute of Petrochemicals Engineering and Technology(Formerly Central Institute of Plastics Engineering andTechnology) (CIPET)  Guindy  Chennai 600032",
+  "Type": "Central Government"
+ },
+ {
+  "College Code": 1322,
+  "Name": "Dhanalakshmi Srinivasan College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Dhanalakshmi Srinivasan College of Engineering and Technology,ECR, Poonjeri, Mamallapuram, Kanchipuram-603104.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1324,
+  "Name": "Sri Sai Ram Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Sai Ram Institute of Technology (Autonomous), Sai LeoNagar, Dharkast Road, West Tambaram, Kanchipuram, Chennai-600044.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1325,
+  "Name": "St. Joseph College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "NIL",
+  "Full Data": "St. Joseph College of Engineering, Trinity Campus, Nemili BBeemanthangal Village, Sriperumbudur, Kancheepuram District,Chennai-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1333,
+  "Name": "Shikshaa Institute of Advanced Technologies (formerly Vi Institute of Technology)",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Shikshaa Institute of Advanced Technologies (formerly ViInstitute of Technology), No. 96 SirunkundramPost,Chengalpattu Taluk,Kancheepuram District-603108.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1335,
+  "Name": "Sri Krishna Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Krishna Institute of Technology, Navaneedam Nagar,Panapakkam, Near Padappai, Kanchipuram-601301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1339,
+  "Name": "Mahalakshmi Tech Campus (formerly Mahalakshmi Engineering College)",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Mahalakshmi Tech Campus (formerly Mahalakshmi EngineeringCollege), No.1 Bharathiyar Street, Prashanthi Nagar,Chromepet,Chennai-600044.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1399,
+  "Name": "Chennai Institute of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Chennai Institute of Technology (Autonomous) Puduper VillageNandambakkam Post  Kundrathur  Chennai 600069",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1400,
+  "Name": "Mohamed Sathak A.J. Academy of Architecture",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Mohamed Sathak A.J. Academy of Architecture, IT Highway, 34,Old Mahabalipuram Road, Egattur, Chenglepet Taluk,Kancheepuram District-603103.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1401,
+  "Name": "Adhiparasakthi Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Adhiparasakthi Engineering College, Melmaruvathur, CheyyurTaluk, Kancheepuram District-603319.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1402,
+  "Name": "Annai Teresa College of Engineering",
+  "District": "KALLAKURICHI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Annai Teresa College of Engineering, Thirunavalur, UlundurpetTaluk, Villupuram District-607204.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1405,
+  "Name": "Dhanalakshmi College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Dhanalakshmi College of Engineering, Manimangalam PuducheriRoad, Manimangalam, Manimangalam Post, SriperumbudurTaluk, Kancheepuram District, Chennai-601301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1407,
+  "Name": "G K M College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "G K M College of Engineering and Technology, G K M Nagar,Alappakkam-Mappedu Road, New Perugalathur, Chennai-600063.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1408,
+  "Name": "IFET College of Engineering",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "IFET College of Engineering (Autonomous), IFET Nagar,Gangarampalayam, Valavanur Post, Villupuram District-605108.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1409,
+  "Name": "Karpaga Vinayaga College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Karpaga Vinayaga College of Engineering and Technology, G.S.T.Road, Chinna Kolambakkam, Palayanoor Post, MadurantagamTaluk, Kancheepuram Dist-603308.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1411,
+  "Name": "Madha Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Madha Engineering College, Madha Nagar,Somangalam Road,Kundrathur, Kanchipuram, Chennai-600069.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1412,
+  "Name": "Mailam Engineering College",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Mailam Engineering College, Mailam, Tindivanam Taluk,Villupuram District-604304.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1413,
+  "Name": "Sri Venkateswaraa College of Technology",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Venkateswaraa College of Technology, Sirukulathur, VadakalVillage, Mathur Post, Sriperumbhudur, Kanchipuram-602105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1414,
+  "Name": "Prince Shri Venkateshwaraa Padmavathy Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Prince Shri Venkateshwaraa Padmavathy Engineering College(Autonomous), Medavakkam - Mambakkam Road, Ponmar,Kanchipuram, Chennai-600127.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1415,
+  "Name": "T.S.M.Jain College of Technology",
+  "District": "KALLAKURICHI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "T.S.M.Jain College of Technology, Melur,KallakurichiTaluk,Villupuram District-606201.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1416,
+  "Name": "Jaya Sakthi Engineering College",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Jaya Sakthi Engineering College, St.Mary's Nagar,Thiruninravur,(Near Avadi), Thiruvallur, Chennai-602024.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1419,
+  "Name": "Sri Sai Ram Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Sai Ram Engineering College (Autonomous), Sai Leo Nagar,Poonthandalam Village, Dharkast Post, West Tambram,Kanchipuram, Chennai-600044.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1420,
+  "Name": "Tagore Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Tagore Engineering College, Rathinamangalam, Vandalur,Kanchipuram, Chennai-600127.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1421,
+  "Name": "V.R.S. College of Engineering and Technology",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "V.R.S. College of Engineering and Technology, Arasur & Post,Ulundurpet Taluk, Villupuram District-607107.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1422,
+  "Name": "SRM Valliammai Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "SRM Valliammai Engineering College (Autonomous), S.R.M.Nagar, Kattankulathur, Chengalpattu, Kancheepuram, Chennai-603203.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1423,
+  "Name": "Asan Memorial College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Asan Memorial College of Engineering and Technology, AsanNagar, 9th kilometer, Chengalpattu - Mahabalipuram Highway,Post Box No.6, Chengalpattu-603001.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1424,
+  "Name": "Dhaanish Ahmed College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Dhaanish Ahmed College of Engineering, Dhaanish Nagar,Vanchuvancherry, Padappai(Near Tambaram), SriperumbudurTaluk, Kancheepuram District-601301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1426,
+  "Name": "Sri Ramanujar Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Ramanujar Engineering College, Vandalur, Kolapakkam,Kanchipuram, Chennai-600127.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1427,
+  "Name": "Sri Krishna Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Krishna Engineering College, Panapakkam Near Padappai ViaTambaram, Kanchipuram, Chennai-601301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1428,
+  "Name": "E.S.College of Engineering and Technology",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "E.S.College of Engineering and Technology, Chennai Trunk Road,Ayyankoilpattu, Villupuram-605602.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1430,
+  "Name": "Maha Barathi Engineering College",
+  "District": "KALLAKURICHI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Maha Barathi Engineering College, A. Vasudevanur (post),Chinnasalem, Kallakurichi (Taluk), Villupuram-606201.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1431,
+  "Name": "New Prince Shri Bhavani College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "New Prince Shri Bhavani College of Engineering and Technology(Autonomous), Vengaivasal Main Road, Gowrivakkam, Chennai-600073.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1432,
+  "Name": "Rajalakshmi Institute of Technology",
+  "District": "THIRUVALLUR",
+  "Region": "CHENNAI",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Rajalakshmi Institute of Technology (Autonomous), BangaloreHighway Road, Kuthambakkam, Chennai-600124.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1434,
+  "Name": "Surya Group of Institutions",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Surya Group of Institutions, NH-45, GST Road, Vikiravandi,Villupuram-605652.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1436,
+  "Name": "A.R.Engineering College",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "A.R.Engineering College, Vadakuchipalayam, Kappiyampuliyurpost, Villupuram-605601.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1437,
+  "Name": "Rrase College of Engineering",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Rrase College of Engineering, Vanjuvancherry, Padappai,Sriperumbadur, Kancheepuram -601301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1438,
+  "Name": "Sree Krishna College of Engineering",
+  "District": "VELLORE",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sree Krishna College of Engineering, Anaicut Post, Unnai Village,Vellore-632101.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1441,
+  "Name": "A.K.T.Memorial College of Engineering and Technology",
+  "District": "KALLAKURICHI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "A.K.T.Memorial College of Engineering and Technology,Neelamangalam( Post ), Kallakurichi Taluk, Villupuram District-606202.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1442,
+  "Name": "Prince Dr. K. Vasudevan College of Engineering and Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Prince Dr. K. Vasudevan College of Engineering and Technology,Medavakkam-Mambakkam Road, Ponmar, Chennai-600127.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1444,
+  "Name": "R.M.Engineering College",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "R.M.Engineering College,  Zamin Endathur Village,Madurantakam, Kanchipuram-603311.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1445,
+  "Name": "Sri Rangapoopathi College of Engineering",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Rangapoopathi College of Engineering, Alampoondi Village &Post, Gingee Taluk, Villupuram District-604151.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1449,
+  "Name": "Saraswathy College of Engineering and Technology",
+  "District": "VILLUPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Saraswathy College of Engineering and Technology, NH-45 MainRoad, Olakkur, Tindivanam, Villupuram-604307.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1450,
+  "Name": "Loyola-ICAM College of Engineering and Technology",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Loyola-ICAM College of Engineering and Technology, LoyolaCollege Campus, Chennai-600034.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1452,
+  "Name": "PERI Institute of Technology",
+  "District": "CHENGALPATTU",
+  "Region": "CHENNAI",
+  "Governance": "Autonomous",
+  "Full Data": "PERI Institute of Technology (Autonomous),Mannivakkam,Tambaram, Kancheepuram, Chennai-600048.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1501,
+  "Name": "Adhiparasakthi College of Engineering",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Adhiparasakthi College of Engineering, G.B.Nagar, Kalavai, ArcotTaluk, Vellore District-632506.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1503,
+  "Name": "Arulmigu Meenakshi Amman College of Engineering",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Arulmigu Meenakshi Amman College of Engineering,Vadamavandal Village, Namandi Post,(NearKanchipuram),Tiruvanamalai-604410.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1504,
+  "Name": "Arunai Engineering College",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Arunai Engineering College, Chittor-Cuddalore Raod, Mathur,Tiruvannamalai-606603.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1505,
+  "Name": "C.Abdul Hakeem College of Engineering and Technology",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "C.Abdul Hakeem College of Engineering and Technology,Hakeem Nagar, Melvisharam, Vellore -632509.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1507,
+  "Name": "Ganadipathy Tulsi's Jain Engineering College",
+  "District": "VELLORE",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Ganadipathy Tulsi's Jain Engineering College, Chittoor-CuddaloreRoad, Kaniyambadi, Vellore-632102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1509,
+  "Name": "Meenakshi College of Engineering",
+  "District": "CHENNAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Meenakshi College of Engineering, 12,Vembuli Amman KoilStreet, West K K Nagar, Chennai-600078.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1510,
+  "Name": "Priyadarshini Engineering College",
+  "District": "TIRUPATHUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Priyadarshini Engineering College, Chettiyappanur Village &Post, Vaniyambadi, Vellore-635751.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1511,
+  "Name": "RANIPPETTAI ENGINEERING COLLEGE",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "RANIPPETTAI ENGINEERING COLLEGE,THENKADAPPANTHANGAL, VELLORE DISTRICT 632513",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1511,
+  "Name": "RANIPPETTAI ENGINEERING COLLEGE",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "RANIPPETTAI ENGINEERING COLLEGE,THENKADAPPANTHANGAL, VELLORE DISTRICT 632514",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1512,
+  "Name": "S.K.P. Engineering College",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "S.K.P. Engineering College, Chinnkangiyanur, Somasipadi Post,Tiruvannamalai District-606611.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1513,
+  "Name": "Sri Balaji Chockalingam Engineering College",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Balaji Chockalingam Engineering College, Irumbedu, ArniTaluk,Tiruvannamalai District-632317.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1514,
+  "Name": "Sri Nandhanam College of Engineering and Technology",
+  "District": "VELLORE",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Nandhanam College of Engineering and Technology,Molagarampatti, Tirupattur, Vellore-635601.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1516,
+  "Name": "Thanthai Periyar Government Institute of Technology",
+  "District": "VELLORE",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Thanthai Periyar Government Institute of Technology  BagayamVellore District 632002",
+  "Type": "Government"
+ },
+ {
+  "College Code": 1517,
+  "Name": "Thirumalai Engineering College",
+  "District": "KANCHIPURAM",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Thirumalai Engineering College, Kilambi, Krishnapuram Post,Kanchipuram-631551.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1518,
+  "Name": "Thiruvalluvar College of Engineering and Technology",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Thiruvalluvar College of Engineering and Technology,Arunachala City,Ponnur Hills, Vandavasi, ThiruvannamalaiDistrict-604505.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1519,
+  "Name": "Bharathidasan Engineering College",
+  "District": "TIRUPATHUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Bharathidasan Engineering College, K.Bandarapalli Post,Nattrampalli, Vellore District-635854.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1520,
+  "Name": "Kingston Engineering College",
+  "District": "VELLORE",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Kingston Engineering College, Chittoor Main Road, ChiristianpetVillage, Mettukulam Panchayat, Katpadi Taluk, Vellore District-632059.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1523,
+  "Name": "Global Institute of Engineering and Technology",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Global Institute of Engineering and Technology, 257\/1,Bangalore-Chennai Highway,Melvisharam, Vellore-632509.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1524,
+  "Name": "Annamalaiar College Of Engineering",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Annamalaiar College Of Engineering, Chetpet-Polur Road, PolurTaluk, Thiruvannamalai District-606902.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1525,
+  "Name": "Podhigai College of Engineering and Technology",
+  "District": "TIRUPATHUR",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Podhigai College of Engineering and Technology, Salem MainRoad, Adiyur Post, Tirupattur Taluk,Tirupattur, Vellore District.-635601.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1526,
+  "Name": "Sri Krishna College of Engineering",
+  "District": "RANIPET",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Krishna College of Engineering, T.R.S. Campus, Sri KrishnaNagar, Tiruttani Road,Arakkonam, Vellore-631003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1529,
+  "Name": "Oxford College of Engineering",
+  "District": "TIRUVANNAMALAI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Oxford College of Engineering, Venmani Village, KaraipoondiPost, Polur, Tiruvannamalai-606803.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 1605,
+  "Name": "Idhaya Engineering College for Women",
+  "District": "KALLAKURICHI",
+  "Region": "CHENNAI",
+  "Governance": "NIL",
+  "Full Data": "Idhaya Engineering College for Women, NainarpalayamRoad,Chinna Salem, Villupuram District.-606201.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2005,
+  "Name": "Government College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Government College of Technology (Autonomous)  ThadagamRoad  Coimbatore District 641013",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2006,
+  "Name": "PSG College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": 67,
+  "Governance": "Autonomous",
+  "Full Data": "PSG College of Technology (Autonomous)  PeelameduCoimbatore District 641004",
+  "Type": "Government Aided"
+ },
+ {
+  "College Code": 2007,
+  "Name": "Coimbatore Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Coimbatore Institute of Technology (Autonomous)  CivilAerodrome Post  Coimbatore District 641014",
+  "Type": "Government Aided"
+ },
+ {
+  "College Code": 2025,
+  "Name": "Anna University Regional Campus - Coimbatore",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "University",
+  "Full Data": "Anna University Regional Campus - Coimbatore  MaruthamalaiMain Road  Navavoor Bharathiyar University PostSomayampalayam  Coimbatore District 641046",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2302,
+  "Name": "Sri Shanmugha College of Engineering and Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Shanmugha College of Engineering and Technology(Autonomous), Pullipalayam, Morur(PO), Sankari Taluk, SalemDistrict-637304.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2327,
+  "Name": "N.S.N. College of Engineering and Technology",
+  "District": "KARUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "N.S.N. College of Engineering and Technology, N.S.N, KalviNagar, Karur - Madurai NH-7, Manalmedu, Karur-639003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2329,
+  "Name": "Rathinam Technical Campus",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Rathinam Technical Campus (Autonomous), Rathinam TechzoneCampus, Pollachi Road, Eachanari, Coimbatore-641021.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2332,
+  "Name": "Aishwarya College of Engineering and Technology",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Aishwarya College of Engineering and Technology, Errattaikarad,Paruvachi (Post), Anthiyur, Bhavani (Taluk), Erode District-638312.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2338,
+  "Name": "Asian College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Asian College of Engineering and Technology, 294\/2,AsianCollege Road, Kondayampalayam, Near Saravanampatti,Coimbatore-641110.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2341,
+  "Name": "Ganesh College of Engineering",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Ganesh College of Engineering, Attur Main Road, Mettupatti,Salem-636111.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2342,
+  "Name": "Sri Ranganathar Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Sri Ranganathar Institute of Engineering and Technology, S.FNo:162, Athipalayam village, Thudiyalur-kovilpalayam Road,Coimbatore-641110.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2343,
+  "Name": "Indian Institute of Handloom Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Indian Institute of Handloom Technology  Foulke's CompoundThillai Nagar  Salem District 636001",
+  "Type": "Central Government"
+ },
+ {
+  "College Code": 2345,
+  "Name": "Dhirajlal Gandhi College of Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Dhirajlal Gandhi College of Technology, Sikkanampatty,Opposite to Airport,Omalur Taluk, Salem District-636309.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2346,
+  "Name": "Shree Sathyam College of Engineering and Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Shree Sathyam College of Engineering and Technology,Manjakkal Patti, Kuppanur Post, Sankari Taluk, Salem District-637301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2347,
+  "Name": "A V S College of Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "A V S College of Technology, Attur Main Road, Near AVS Collegeof Arts & Science, Chinnagoundapuram, Salem-636106.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2349,
+  "Name": "Dhaanish Ahmed Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Dhaanish Ahmed Institute of Technology, Pitchanur Village,Coimbatore-641018.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2350,
+  "Name": "Jairupaa College of Engineering",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Jairupaa College of Engineering, Thottiapalayam, Kathankanni-Po, Kangayam-Tk, Tiruppur-641604.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2354,
+  "Name": "Pollachi Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Pollachi Institute of Engineering and Technology, 107\/1,Poosaripatti Village, Pollachi to Dharapuram road,Poosaripatti(post) Pollachi, Coimbatore-642205.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2356,
+  "Name": "Arulmurugan College of Engineering",
+  "District": "KARUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Arulmurugan College of Engineering, Karvazhi Road, Thennilai,Aravakurichy Taluk, Karur-639206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2357,
+  "Name": "V.S.B. College of Engineering Technical Campus",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "V.S.B. College of Engineering Technical Campus (Autonomous),S.F. No.91\/2A,91\/2B,252, 253\/1, Solavampalayam Village,Kinathukadavu, Pollachi Taluk, Coimbatore District-642109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2360,
+  "Name": "Suguna College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Suguna College of Engineering, Nehru Nagar (West), KalapattiRoad, Civil Aerodrome (Post), Coimbatore-641014.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2367,
+  "Name": "Arjun College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Arjun College of Technology, 310\/1B, Chettiyakkapalayam,Kinathukadavu, Coimbatore-642120.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2368,
+  "Name": "Vishnu Lakshmi College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Vishnu Lakshmi College of Engineering and Technology,10\/1,Kambar Street, Kanjikonampalayam, Vellalore(PO),Coimbatore-641111.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2369,
+  "Name": "Government College of Engineering, Chettikkarai Post District",
+  "District": "DHARMAPURI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering  Chettikkarai PostDharmapuri District 635704",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2377,
+  "Name": "PSG Institute of Technology and Applied Research",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "101-150",
+  "Governance": "NIL",
+  "Full Data": "PSG Institute of Technology and Applied Research, AvinashiRoad,Neelambur, Sulur,Coimbatore -641062.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2378,
+  "Name": "Cheran College of Technology",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Cheran College of Technology, Cheran Nagar, Thittuparai,Kangeyam, Tiruppur-638701.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2601,
+  "Name": "Adhiyamaan College of Engineering",
+  "District": "KRISHNAGIRI",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Adhiyamaan College of Engineering (Autonomous), AeriCampus, Dr.M.G.R.Nagar, Hosur, Krishnagiri District-635109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2602,
+  "Name": "Annai Mathammal Sheela Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Annai Mathammal Sheela Engineering College, Erumapatty Post,Namakkal-637013.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2603,
+  "Name": "Government College of Engineering, Bargur",
+  "District": "KRISHNAGIRI",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Government College of Engineering (Autonomous)  BargurKrishnagiri District 635104",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2607,
+  "Name": "K S Rangasamy College of Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "K S Rangasamy College of Technology (Autonomous), K.S.R KalviNagar, Thokkavadi, Tiruchengode Tk, Namakkal-637215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2608,
+  "Name": "M.Kumarasamy College of Engineering",
+  "District": "KARUR",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "M.Kumarasamy College of Engineering (Autonomous),Thalavapalayam Post,Punjai Thottakkurichi Village, Karur Tk,Karur-639113.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2609,
+  "Name": "Mahendra Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Mahendra Engineering College (Autonomous), Mahendhirapuri,Mallasamudram West, Vadugapalayam Post,TiruchengoduTaluk, Namakkal District-637503.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2610,
+  "Name": "Muthayammal Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Muthayammal Engineering College (Autonomous), Kakkaveri,Rasipuram (Tk), Namakkal District-637408.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2611,
+  "Name": "Paavai Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Paavai Engineering College (Autonomous), NH-7, Paavai Nagar,Pachal, Namakkal-637018.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2612,
+  "Name": "PGP College of Engineering and Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "PGP College of Engineering and Technology, Namakkal-Paramathi NH 7 Road, Namakkal-637207.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2613,
+  "Name": "K S R College of Engineering",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "K S R College of Engineering (Autonomous), K S R Kalvi Nagar,Thokkavadi, Tiruchengode, Namakkal Dist-637215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2614,
+  "Name": "SSM College of Engineering",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "SSM College of Engineering, NH-47 Salem Main Road,Komarapalayam, Namakkal District-638183.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2615,
+  "Name": "Government College of Engineering, Karuppur District",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Government College of Engineering (Autonomous)  KaruppurSalem District 636011",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2616,
+  "Name": "Sapthagiri College of Engineering",
+  "District": "DHARMAPURI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Sapthagiri College of Engineering, NH-7, Krishnagiri MainRoad,Palacode Taluk Periyanahalli Village & Post DharmapuriDistrict-635205.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2617,
+  "Name": "Sengunthar Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Sengunthar Engineering College (Autonomous),Kosavampalayam, Kumaramangalam (Post),Tiruchengode(Taluk),Namakkal District-637205.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2618,
+  "Name": "Sona College of Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Sona College of Technology (Autonomous), Sona Nagar,Thiagarajar Polytechnic College Road, Suramangalam(P.O),Salem District-636005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2620,
+  "Name": "Vivekanandha College of Engineering for Women",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Vivekanandha College of Engineering for Women (Autonomous),Sathiyanaickenpalayam Village, Elayampalayam, Tiruchengode,Namakkal District-637205.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2621,
+  "Name": "Er. Perumal Manimekalai College of Engineering",
+  "District": "KRISHNAGIRI",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Er. Perumal Manimekalai College of Engineering (Autonomous),17th Km Hosur - Krishnagiri NH7, Nallaganakothapalli, NearKoneripalli, Hosur Taluk, Krishnagiri District-635117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2622,
+  "Name": "V S B Engineering College",
+  "District": "KARUR",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "V S B Engineering College (Autonomous), N.H.67, Covai Road,Karudayampalayam (Village & Post), Aravakurichi (TK), Karur-639111.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2623,
+  "Name": "Mahendra College of Engineering",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Mahendra College of Engineering, 12th KM Attur Main Road,Minnampalli, Salem-636106.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2624,
+  "Name": "Gnanamani College of Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Gnanamani College of Technology (Autonomous), NH-7, A.K.Samuthiram, Pachal Post, Namakkal District-637018.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2625,
+  "Name": "The Kavery Engineering College",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "The Kavery Engineering College, M. Kalipatti, Mecheri (Post),Mettur Taluk, Salem District-636453.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2627,
+  "Name": "Selvam College of Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Selvam College of Technology (Autonomous), Salem Road NH-7,Pappinaickenpatti (Post), Ponnusamy Nagar, Namakkal (Tk & Dt)637003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2628,
+  "Name": "Paavai College of Engineering",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Paavai College of Engineering, Paavai Nagar, NH-7,Pachal,Namakkal-637018.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2630,
+  "Name": "Chettinad College of Engineering and Technology",
+  "District": "KARUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Chettinad College of Engineering and Technology, NH-67, Karurto Trichy Highways, Puliyur CF, Karur-639114.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2632,
+  "Name": "Mahendra Institute of Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Mahendra Institute of Technology (Autonomous),Mahendhirapuri, Mallasamudram West, Vadugapalayam Post,Tiruchengodu Taluk, Namakkal District-637503.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2633,
+  "Name": "Vidyaa Vikas College of Engineering and Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Vidyaa Vikas College of Engineering and Technology,Varahoorampatti Village, Tiruchengode Taluk, Namakkal-637214.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2634,
+  "Name": "Excel Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Excel Engineering College (Autonomous), NH-47 Salem MainRoad, Sankari West Post, Tiruchengode Taluk, Pallakapalayam,Namakkal District-637303.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2635,
+  "Name": "CMS College of Engineering",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "CMS College of Engineering, CMS Nagar, Eranapuram Post,Namakkal-637003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2636,
+  "Name": "AVS Engineering College",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "AVS Engineering College, Military Road, Ammapet, Salem-636003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2638,
+  "Name": "Mahendra Engineering College for Women",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Mahendra Engineering College for Women, KomaramanagalamPost,Tiruchengode Taluk,Namakkal District-637205.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2639,
+  "Name": "R P Sarathy Institute of Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "R P Sarathy Institute of Technology , Poosaripatty(PO), OmalurTaluk, Salem-636305.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2640,
+  "Name": "Jayalakshmi Institute of Technology",
+  "District": "DHARMAPURI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Jayalakshmi Institute of Technology, Thoppur, DharmapuriDistrict-636352.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2641,
+  "Name": "Varuvan Vadivelan Institute of Technology",
+  "District": "DHARMAPURI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Varuvan Vadivelan Institute of Technology, NH 7, KrishnagiriMain Road, Gundalapatty, Dharmapuri-636703.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2642,
+  "Name": "P.S.V.College of Engineering and Technology",
+  "District": "KRISHNAGIRI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "P.S.V.College of Engineering and Technology, Mittapalli,Balinayanapalli Post, Krishnagiri-635108.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2643,
+  "Name": "Bharathiyar Institute of Engineering for Women",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Bharathiyar Institute of Engineering for Women, 43\/3,Deviyakurichi, Attur Taluk,Salem District-636112.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2646,
+  "Name": "Tagore Institute of Engineering and Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Tagore Institute of Engineering and Technology, Salem-ChennaiBye Pass Road, Deviyakurichi (Po), Attur (Tk), Salem (Dt)-636112.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2647,
+  "Name": "J.K.K.Nataraja College of Engineering and Technology",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "J.K.K.Nataraja College of Engineering and Technology, Sf No.147\/1,2,4 Komarapalayam Amani, Thattankuttai Panchayat,Tiruchengode, Namakkal-638183.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2648,
+  "Name": "Annapoorana Engineering College",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Annapoorana Engineering College (Autonomous), Sankari MainRoad (NH-47), Periyaseeragapadi, Salem-636308.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2650,
+  "Name": "Christ The King Engineering College",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Christ The King Engineering College, Cecilia Gardens,Chikkarampalayam Village, Karamadai, Coimbatore-641104.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2651,
+  "Name": "Jai Shriram Engineering College",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Jai Shriram Engineering College , Dharapuram Road, Tirupur-638660.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2652,
+  "Name": "AL-Ameen Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "AL-Ameen Engineering College (Autonomous),Karundevanpalayam, Nanjai Uthukkuli Post, Erode District-638104.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2653,
+  "Name": "Knowledge Institute of Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Knowledge Institute of Technology (Autonomous), KIOTCampus, Kakapalayam (PO), Salem-637504.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2656,
+  "Name": "Builders Engineering College",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Builders Engineering College (Autonomous), EBET KnowledgePark, Erode Road Nathakadaiyur, Kangeyam, Tiruppur-638108.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2658,
+  "Name": "V S A Group of Institutions",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "V S A Group of Institutions, NH-47 Main Road,Uthamasolapuram Post, Salem-636010.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2659,
+  "Name": "Salem College of Engineering and Technology",
+  "District": "SALEM",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Salem College of Engineering and Technology, NH-68 Salem-Attur Main Road, Mettupatty Perumapalayam, Salem-636111.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2673,
+  "Name": "Sree Sakthi Engineering College",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Sree Sakthi Engineering College (Autonomous), 899\/1 & 898\/2,Bettathapuram, Bilichi Village, Karamadai, Coimbatore-641104.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2683,
+  "Name": "Shreenivasa Engineering College",
+  "District": "DHARMAPURI",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Shreenivasa Engineering College, B.Pallipatti, Bommidi,Pappireddipatti Taluk, Dharmapuri District-635301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2702,
+  "Name": "Bannari Amman Institute of Technology",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Bannari Amman Institute of Technology (Autonomous), Sathy-Bhavani Road, (State Highway), Alathukombai Post,Sathyamangalam (Taluk), Erode District-638401.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2704,
+  "Name": "Coimbatore Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Coimbatore Institute of Engineering and Technology(Autonomous), Vellimalaipattinam, Narasipuram Post,Thondamuthur Via, Coimbatore-641109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2705,
+  "Name": "CSI College of Engineering",
+  "District": "THE NILGIRIS",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "CSI College of Engineering, Ketti Valley, The Nilgiris-643215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2706,
+  "Name": "Dr Mahalingam College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Dr Mahalingam College of Engineering and Technology(Autonomous), Mackkinaickenpatti Post, Udumalai Road,Pollachi, Coimbatore-642003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2707,
+  "Name": "Erode Sengunthar Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Erode Sengunthar Engineering College (Autonomous),Thudupathi, Perundurai (Tk), Erode District-638057.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2708,
+  "Name": "Hindusthan College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Hindusthan College of Engineering andTechnology(Autonomous), Othakkalmandapam Village,Coimbatore South Taluk, Coimbatore District-641032.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2709,
+  "Name": "Government College of Engineering (Formerly Institute of Road and Transport Technology)",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering (Formerly Institute of Roadand Transport Technology)  Vasavi College Post  Erode District638316",
+  "Type": "Government"
+ },
+ {
+  "College Code": 2710,
+  "Name": "Karpagam College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Karpagam College of Engineering (Autonomous),S.F.No.758,759,760 Othakkal Mandapam, Coimbatore -641032.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2711,
+  "Name": "Kongu Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Kongu Engineering College (Autonomous), Perundurai RailwayStation Road,Thoppupalayam,Perundurai, Erode-638052.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2712,
+  "Name": "Kumaraguru College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Kumaraguru College of Technology (Autonomous),Chinnavedampatti, Coimbatore-641049.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2713,
+  "Name": "M.P.Nachimuthu M.Jaganathan Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "M.P.Nachimuthu M.Jaganathan Engineering College,Chennimalai, Erode-638112.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2715,
+  "Name": "Nandha Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Nandha Engineering College (Autonomous), 28,Chennimalaipalayam Road, Pitchandampalayam Post, Erode-638052.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2716,
+  "Name": "Park College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Park College of Engineering and Technology, Avinashi Road (NH-47), Kaniyur,Coimbatore-641659.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2717,
+  "Name": "Sasurie College of Engineering",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Sasurie College of Engineering, Vijayamangalam, Tirupur District-638056.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2718,
+  "Name": "Sri Krishna College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": 83,
+  "Governance": "Autonomous",
+  "Full Data": "Sri Krishna College of Engineering and Technology(Autonomous), Sugunapuram, Kuniamuthur Post, Coimbatore-641008.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2719,
+  "Name": "Sri Ramakrishna Engineering College",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Ramakrishna Engineering College (Autonomous),Vattamalaipalayam, NGGO Colony Post,  Coimbatore-641022.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2721,
+  "Name": "Tamilnadu College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Tamilnadu College of Engineering, Palanisame Ravi Nagar,Karumathampatti Post, Coimbatore-641659.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2722,
+  "Name": "Sri Krishna College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Krishna College of Technology (Autonomous), KovaipudurPost, Coimbatore-641042.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2723,
+  "Name": "Velalar College of Engineering and Technology",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Velalar College of Engineering and Technology (Autonomous),Perundurai Road Thindal Post, Erode-638012.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2725,
+  "Name": "Sri Ramakrishna Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Ramakrishna Institute of Technology (Autonomous),Pachapalayam, Perur Chettipalayam, Coimbatore-641010.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2726,
+  "Name": "SNS College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "SNS College of Technology (Autonomous), Sathy Main Road,Vazhiyampalayam, Saravanampatti Post, Coimbatore-641035.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2727,
+  "Name": "Sri Shakthi Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Shakthi Institute of Engineering and Technology(Autonomous), Sri Shakthi Nagar, L & T By-pass Road,Chinniyampalayam Post, Coimbatore-641062.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2729,
+  "Name": "Nehru Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Nehru Institute of Engineering and Technology (Autonomous),Nehru Gardens, Thirumalayampalayam (Post), Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2731,
+  "Name": "RVS College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "RVS College of Engineering and Technology (Autonomous),Kumaran Kottam Campus, Kannampalayam Post, Coimbatore-641402.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2732,
+  "Name": "Info Institute of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Info Institute of Engineering, S F No.194-200, N.H.209, SathyRoad, Sarakarsamakulam, Kovilpalayam, Coimbatore-641107.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2733,
+  "Name": "Angel College of Engineering and Technology",
+  "District": "TIRUPPUR",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Angel College of Engineering and Technology, PK PalayamPO,Dharapuram Main Road, Ugayanur village, Tiruppur-641665.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2734,
+  "Name": "SNS College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "SNS College of Engineering (Autonomous), Sathy Main Road,Kurumbapalayam Post, Coimbatore-641107.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2735,
+  "Name": "Karpagam Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Karpagam Institute of Technology (Autonomous), S.F. NO.247,248, L&T Bypass Road, Seerapalayam Village, BodipalayamPost, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2736,
+  "Name": "Dr N.G.P. Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Dr N.G.P. Institute of Technology (Autonomous), Dr. N.G.P.Nagar, Kalapatti Road, Coimbatore-641048.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2737,
+  "Name": "Sri Sai Ranganathan Engineering College",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Sri Sai Ranganathan Engineering College , Viraliyur Post,Thondamuthur(via), Coimbatore-641109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2739,
+  "Name": "Sri Eshwar College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "Sri Eshwar College of Engineering (Autonomous), KondampattiPost, Vadasithur Via, Coimbatore-641202.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2740,
+  "Name": "Hindusthan Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Hindusthan Institute of Technology (Autonomous),Othakkalmandapam Post, Coimbatore-641032.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2741,
+  "Name": "P A College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "P A College of Engineering and Technology (Autonomous),Palladam Road, Pollachi, Coimbatore Dt.-642002.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2743,
+  "Name": "Dhanalakshmi Srinivasan College of Engineering (CBE)",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Dhanalakshmi Srinivasan College of Engineering (CBE), NH-47,Palakkad Main Road, Navakkarai Post, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2744,
+  "Name": "Adithya Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Adithya Institute of Technology (Autonomous), S.F.No.348\/1,349\/1, Kurumbapalayam, SS Kulam(PO), Coimbatore-641107.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2745,
+  "Name": "Kathir College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Kathir College of Engineering (Autonomous), WISDOM TREE,Avinashi Road, Neelambur, Coimbatore-641062.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2747,
+  "Name": "Shree Venkateshwara Hi-Tech Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Shree Venkateshwara Hi-Tech Engineering College(Autonomous), Erode-Sathy Main Road,Sri Kalaivani Nagar,Othakuthirai,K, Mettupalayam (Po), Gobichettipalayam (Tk),Erode (Dt)-638455.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2748,
+  "Name": "Surya Engineering College",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Surya Engineering College, Perundurai Road,Manalmedu,Mettukadai,Kathirampatti Post, Erode-638107.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2749,
+  "Name": "Easa College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Easa College of Engineering and Technology, NH-47, Palakkadmain Road, Navakkarai Post, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2750,
+  "Name": "KIT - Kalaignarkarunanidhi Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "KIT - Kalaignarkarunanidhi Institute of Technology(Autonomous), S.F.No. 282,S.F.No. 283 Kannampalayam Post,Coimbatore-641402.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2751,
+  "Name": "KGISL Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "KGISL Institute of Technology, 365, KGISL Campus, ThudiyalurRoad, Saravanampatti, Coimbatore-641035.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2752,
+  "Name": "Nandha College of Technology",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Nandha College of Technology, 235, Chennimalaipalayam Road,Pitchandampalayam Post, Veppampalayam Village, Erode-638052.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2753,
+  "Name": "PPG Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "PPG Institute of Technology, Rathnagiri Road, Saravanampatti,Coimbatore-641035.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2755,
+  "Name": "Nehru Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Nehru Institute of Technology (Autonomous), Jawahar Gardens,Kaliapuram, Thirumalayampalayam, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2758,
+  "Name": "JKK Munirajah College of Technology",
+  "District": "ERODE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "JKK Munirajah College of Technology (Autonomous), 377\/1A,Punjai Thurayampalayam, Thookkanickenpalayam (Post),Thookkanickenpalayam, Gobi (Tk), Erode-638506.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2761,
+  "Name": "United Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "United Institute of Technology (Autonomous),G.Koundampalayam, Periyanaickenpalayam, Coimbatore-641020.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2762,
+  "Name": "Jansons Institute of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "Jansons Institute of Technology (Autonomous), SF.NO.443\/1,2,442\/1A & 442\/1B Karumathampatty, Coimbatore-641659.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2763,
+  "Name": "Akshaya College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Akshaya College of Engineering and Technology, SFNo.112\/1CPT,114\/1,115\/1,116\/2C, BagavathipalayamRoad,Kinathukadavu, Coimbatore-642109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2764,
+  "Name": "KPR Institute of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "KPR Institute of Engineering and Technology (Autonomous),SF:204\/2 & 204\/4, Kollupalayam Village, Arasur Panchayat,Coimbatore-641407.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2767,
+  "Name": "SRG Engineering College",
+  "District": "NAMAKKAL",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "SRG Engineering College, SH-95,Mohanur Road, Aniyapuram,Namakkal-637017.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2768,
+  "Name": "Park College of Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Park College of Technology, Prema Ravi Nagar,Karumathampatty, Coimbatore-641659.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2769,
+  "Name": "JCT College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "Autonomous",
+  "Full Data": "JCT College of Engineering and Technology (Autonomous),Pichanur, Coimbatore South Taluk, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2770,
+  "Name": "Studyworld College of Engineering",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "Studyworld College of Engineering, Alagu Nachiamman KoilRoad, Palathurai Post, Coimbatore-641105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2772,
+  "Name": "C M S College of Engineering and Technology",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "C M S College of Engineering and Technology,Appachigoundapathy, Kumittipathy Post, Coimbatore-641032.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 2776,
+  "Name": "R V S Technical Campus Coimbatore",
+  "District": "COIMBATORE",
+  "Region": "COIMBATORE",
+  "Governance": "NIL",
+  "Full Data": "R V S Technical Campus Coimbatore, Kumaran Kottam Campus,Kannampalayam, Sulur, Coimbatore-641402.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3011,
+  "Name": "University College of Engineering, Tiruchirappalli (Bharathidasan Institute of Technology)",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Tiruchirappalli  (BharathidasanInstitute of Technology)  Tiruchirappalli District 620024",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3016,
+  "Name": "University College of Engineering, Ariyalur",
+  "District": "ARIYALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Ariyalur  KathankudikaduVillage  Thelur Post  Ariyalur District 621704",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3018,
+  "Name": "University College of Engineering, Thirukkuvalai",
+  "District": "NAGAPATTINAM",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Thirukkuvalai  NagappattinamDistrict 610204",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3019,
+  "Name": "University College of Engineering, Panruti",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Panruti  Chennai-Kumbakonam Highway  Panikkankuppam  Panruti  CuddaloreDistrict 607106",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3021,
+  "Name": "University College of Engineering, Pattukkottai",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Pattukkottai  ECR RoadRajamadam  Pattukkottai Taluk  Thanjavur District 614701",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3410,
+  "Name": "Krishnasamy College of Engineering and Technology",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Krishnasamy College of Engineering and Technology,Nellikuppam Main Road, S.Kumarapuram, Cuddalore-607109.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3425,
+  "Name": "C.K. College of Engineering & Technology",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "C.K. College of Engineering & Technology, Jayaram Nagar,Chellangkuppam, Cuddalore-607003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3454,
+  "Name": "Sri Ramakrishna College of Engineering",
+  "District": "PERAMBALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Sri Ramakrishna College of Engineering, Sri Saradha Nagar, NH -45, Perambalur-621113.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3456,
+  "Name": "KSK College of Engineering and Technology",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "KSK College of Engineering and Technology, Thanjavur MainRoad, Ammapet (Village), Dharasuram Post, KumbakonamTaluk, Thanjavur District-612702.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3460,
+  "Name": "Surya College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Surya College of Engineering , Somu Nagar, Konalai,Tiruchirappalli-621132.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3461,
+  "Name": "Arifa Institute of Technology",
+  "District": "NAGAPATTINAM",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Arifa Institute of Technology, Esanoor, Keelaiyur Post,Tirukkuvalai Taluk, Nagapattinam District-611103.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3464,
+  "Name": "Government College of Engineering, Gandarvakottai Road",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering  Gandarvakottai RoadSengipatti  Thanjavur District 613402",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3465,
+  "Name": "Government College of Engineering, Srirangam",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering  Srirangam  SethurappattiTiruchirappalli District 620012",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3466,
+  "Name": "Nelliandavar Institute of Technology",
+  "District": "ARIYALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Nelliandavar Institute of Technology, Nerunjikorai Village,Pudhupalayam, Ariyalur Taluk & District-621704.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3701,
+  "Name": "K Ramakrishnan College of Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "K Ramakrishnan College of Technology (Autonomous),Kariyamanickam Road, Mannachanallur Taluk, Tiruchirappalli-621112.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3760,
+  "Name": "Sir Issac Newton College of Engineering and Technology",
+  "District": "NAGAPATTINAM",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Sir Issac Newton College of Engineering and Technology,Andhanapeetai Post, Pappakoil, Nagapattinam-611102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3766,
+  "Name": "Star Lion College of Engineering and Technology",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Star Lion College of Engineering and Technology, Main Road,Manankorai, Thanjavur-614206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3782,
+  "Name": "OASYS Institute of Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "OASYS Institute of Technology, Tiruchirappalli-Thuraiyur ManiRoad, Pulivalam P.O Musiri Taluk, Tiruchirappalli-621006.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3786,
+  "Name": "M.A.M. School of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "M.A.M. School of Engineering (Autonomous), Trichy-ChennaiTrunk Road, Siruganur, Tiruchirappalli-621105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3795,
+  "Name": "SRM TRP Engineering College",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "SRM TRP Engineering College  Irungalur  Manachanallur TalukTiruchirappalli District 621105",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3801,
+  "Name": "A.V.C. College of Engineering",
+  "District": "MAYILADUTHURAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "A.V.C. College of Engineering, Mannampandal, Mayiladuthurai,Nagapattinam-609305.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3802,
+  "Name": "Shri Angalamman College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Shri Angalamman College of Engineering and Technology,Ramanan Nagar, Siruganoor, Tiruchirappalli-621105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3803,
+  "Name": "Anjalai Ammal Mahalingam Engineering College",
+  "District": "THIRUVARUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Anjalai Ammal Mahalingam Engineering College, Kovilvenni,Thiruvarur-614403.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3804,
+  "Name": "Arasu Engineering College",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Arasu Engineering College, Chennai Main Road, Thiruvisanallur -Village, Thiruvidaimaruthur - Taluk, Kumbakonam,Thanjavur-612501.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3805,
+  "Name": "Dhanalakshmi Srinivasan Engineering College",
+  "District": "PERAMBALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "Dhanalakshmi Srinivasan Engineering College (Autonomous),Thuraiyur Road, Perambalur-621212.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3806,
+  "Name": "E.G.S. Pillay Engineering College",
+  "District": "NAGAPATTINAM",
+  "Region": "TIRUCHIRAPPALLI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "E.G.S. Pillay Engineering College (Autonomous), Old NagoreRoad, Nagore Post, Nagapattinam District-611002.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3807,
+  "Name": "J.J. College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "J.J. College of Engineering and Technology, Ammapettai,Poolankulathupatti Post, Tiruchirappalli-620009.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3808,
+  "Name": "Jayaram College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Jayaram College of Engineering and Technology, Karattampatty,Pagalavadi, Thuraiyur Taluk, Tiruchirappalli-621014.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3810,
+  "Name": "M A M College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "M A M College of Engineering, Trichy-Chennai Trunk Road,Siruganur, Tiruchirappalli-621105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3811,
+  "Name": "M.I.E.T. Engineering College",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "M.I.E.T. Engineering College (Autonomous), Trichy - PudukkottaiRoad, Gundur, Tiruchirappalli-620007.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3812,
+  "Name": "Mookambigai College of Engineering",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Mookambigai College of Engineering, Srinivasa Nagar,Kalamavur (PO), Keeranur, Pudukkottai-622502.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3813,
+  "Name": "Oxford Engineering College",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Oxford Engineering College, Pirattiyur, Tiruchirappalli-620009.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3814,
+  "Name": "P.R. Engineering College",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "P.R. Engineering College, Thanjavur-Trichy High ways, Vallam,Thanjavur-613403.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3815,
+  "Name": "Pavendar Bharathidasan College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "University",
+  "Full Data": "Pavendar Bharathidasan College of Engineering and Technology,Thanjai Natarajan Nagar, Opp. to Bharathidasan University,Pudukkottai Main Raod, Mathur, Kulathur, Pudukkottai-622515.",
+  "Type": "Government"
+ },
+ {
+  "College Code": 3817,
+  "Name": "Roever Engineering College",
+  "District": "PERAMBALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Roever Engineering College, Elambalur (Post), Perambalur-621212.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3819,
+  "Name": "Saranathan College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "Saranathan College of Engineering (Autonomous), VenkateswaraNagar, Edamalaipattipudur Post, Panjappur Village, SrirangamTaluk, Tiruchirappalli-620012.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3820,
+  "Name": "Trichy Engineering College",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Trichy Engineering College, somu Nagr,Konalai, Tiruchirappalli-621132.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3821,
+  "Name": "A.R.J College of Engineering and Technology",
+  "District": "THIRUVARUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "A.R.J College of Engineering and Technology, ThirumakkottaiMain Road, Edayarnatham Village, Sundarakkottai (PO),Mannargudi Taluk, Thiruvarur-614001.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3822,
+  "Name": "Dr.Navalar Nedunchezhiyan College of Engineering",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Dr.Navalar Nedunchezhiyan College of Engineering, Raja Nagar,Vaithiyanathapuram, Tholudur, Cuddalore-606303.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3825,
+  "Name": "St. Joseph's College of Engineering and Technology",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "St. Joseph's College of Engineering and Technology, A.S.Nagar,Ellupatti, Rawasapatti Post, Inathukanpatti Village, Thanjavur-613403.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3826,
+  "Name": "Kongunadu College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "Kongunadu College of Engineering and Technology(Autonomous), Tholurpatti, Thottiam, Tiruchirappalli-621215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3829,
+  "Name": "M.A.M. College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "M.A.M. College of Engineering and Technology, Trichy-ChennaiTrunk Road, Siruganur, Manachanallur Taluk, Tiruchirappalli-621105.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3830,
+  "Name": "K. Ramakrishnan College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "K. Ramakrishnan College of Engineering (Autonomous),Kariyamanickam Road, Samayapuram, Tiruchirappalli-621112.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3831,
+  "Name": "Indra Ganesan College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Indra Ganesan College of Engineering, Madurai Main Road,Manikandam, Tiruchirappalli-620012.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3833,
+  "Name": "Parisutham Institute of Technology and Science",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "Parisutham Institute of Technology and Science (Autonomous),NH 67 Ring Road, Nanjikottai, Thanjavur-613006.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3841,
+  "Name": "CARE College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "CARE College of Engineering (Autonomous), No.27, Thayanoorvillage, Kuttapatti, Tiruchirappalli-620009.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3843,
+  "Name": "MRK Institute of Technology",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "MRK Institute of Technology, Nattarmangalam Post,Kattumannarkoil, Cuddalore-608301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3844,
+  "Name": "Shivani Engineering College",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Shivani Engineering College, Poolangulathupatti (Post),Srirangam (Taluk), Tiruchirappalli-620009.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3845,
+  "Name": "Imayam College of Engineering",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Imayam College of Engineering, Kannanur Post, Thuraiyur Taluk,Tiruchirappalli-621206.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3846,
+  "Name": "Mother Terasa College of Engineering and Technology",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Mother Terasa College of Engineering and Technology,Mettusalai, Illuppur (Post & Taluk), Pudukkottai District-622102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3848,
+  "Name": "Vandayar Engineering College",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Vandayar Engineering College, Pulavarnatham (Post),Mariammankovil (via), Nagai Main Road, Thanjavur-613501.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3849,
+  "Name": "Annai College of Engineering and Technology",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Annai College of Engineering and Technology, Anakudi Road,Kovilacheri, Kumbakonam, Thanjavur District-612503.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3850,
+  "Name": "Vetri Vinayaha College of Engineering and Technology",
+  "District": "TIRUCHIRAPPALLI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Vetri Vinayaha College of Engineering and Technology,Tholurpatti, Thottiam, Tiruchirappalli-621215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3852,
+  "Name": "Sri Bharathi Engineering College for Women",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Sri Bharathi Engineering College for Women, Aranthangi Road,Kaikurichi, Alangudi Taluk, Pudukkottai-622303.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3854,
+  "Name": "Mahath Amma Institute of Engineering and Technology",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Mahath Amma Institute of Engineering and Technology, Ariyur,Mathiyanaloor-Post, Annavasal Road, Illupur Taluk, Pudukkottai-622101.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3855,
+  "Name": "As-Salam College of Engineering and Technology",
+  "District": "THANJAVUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "As-Salam College of Engineering and Technology,Thirumangalakudi-Aduthurai, Thiruvidaimaruthur, Thanjavur-612102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3857,
+  "Name": "Meenakshi Ramaswamy Engineering College",
+  "District": "ARIYALUR",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Meenakshi Ramaswamy Engineering College, M.R.Kalvi Nagar,Thathanur Post, Udayarpalayam Taluk, Ariyalur District-621804.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3860,
+  "Name": "St.Anne's College of Engineering and Technology",
+  "District": "CUDDALORE",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "St.Anne's College of Engineering and Technology,Anguchettypalayam, Siruvathur Post, Panruti Taluk, CuddaloreDistrict-607110.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3905,
+  "Name": "Kings College of Engineering",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "Autonomous",
+  "Full Data": "Kings College of Engineering (Autonomous), Punalkulam Village,Gandarvakkottai Taluk, Pudukkottai District-613303.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3908,
+  "Name": "Mount Zion College of Engineering and Technology",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Mount Zion College of Engineering and Technology, Lenavilakku, Pilivalam Post,  Pudukkottai-622507.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3918,
+  "Name": "Shanmuganathan Engineering College",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Shanmuganathan Engineering College, Arasampatti, PilivalamPost, Thirumayam Taluk, Pudukkottai District-622507.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3920,
+  "Name": "Sudharsan Engineering College",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Sudharsan Engineering College, Sathiyamangalam, KulathurTaluk, Pudukkottai District-622501.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3923,
+  "Name": "MNSK College of Engineering",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "MNSK College of Engineering, Dhakshinapuram Village,Vallathirakottai (Post), Alangudi Taluk, Pudukkottai-622305.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 3926,
+  "Name": "Chendhuran College of Engineering and Technology",
+  "District": "PUDUKKOTTAI",
+  "Region": "TIRUCHIRAPPALLI",
+  "Governance": "NIL",
+  "Full Data": "Chendhuran College of Engineering and Technology, MaduraiMain Road, Lena Vilakku, Pilivalam Post, Thirumayam Taluk,Pudukkottai District-622507.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4020,
+  "Name": "Anna University Regional Campus - Tirunelveli",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "University",
+  "Full Data": "Anna University Regional Campus - Tirunelveli  Trivandrum RoadPalayamkottai  Tirunelveli District 627007",
+  "Type": "Government"
+ },
+ {
+  "College Code": 4023,
+  "Name": "University College of Engineering, Nagercoil",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Nagercoil  Nagercoil IndustrialEstate  Konam  Kanyakumari District 629004",
+  "Type": "Government"
+ },
+ {
+  "College Code": 4024,
+  "Name": "University V.O.C. College of Engineering, Thoothukudi",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "University",
+  "Full Data": "University V.O.C. College of Engineering  Thoothukudi  NearV.O.C. College  Millerpuram  Thoothukudi District 628008",
+  "Type": "Government"
+ },
+ {
+  "College Code": 4669,
+  "Name": "Thamirabharani Engineering College",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Thamirabharani Engineering College, Ward - 1, Thatchanallur,Chattiram Puthukullam Village, Vepakullam - Chidhabra NagarRoad, Tirunelveli-627358.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4670,
+  "Name": "Rohini College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "Rohini College of Engineering and Technology (Autonomous),Palkumlam, Variyoor Post, Kanyakumari-629401.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4672,
+  "Name": "Stella Mary's College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Stella Mary's College of Engineering, Arunthenkanvilai, Azhikal,Kanyakumari-629202.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4675,
+  "Name": "Universal College of Engineering and Technology",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Universal College of Engineering and Technology, AnbagamCampus, Kadambankulam, Villakku, Radhapuram Road, Vallioor,Tirunelveli-627117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4676,
+  "Name": "Renganayagi Varatharaj College of Engineering",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Renganayagi Varatharaj College of Engineering, SalvarpattiVillage & Post, Thayilpatti Via, Sivakasi Taluk, Virudhunagar-626128.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4677,
+  "Name": "Arunachala Hitech Engineering College (formerly Lourdes Mount College of Engineering and Technology)",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Arunachala Hitech Engineering College (formerly Lourdes MountCollege of Engineering and Technology), Marthandam-KarungalRoad, Chundavilai Mullanganavilai, Nattalam Post, Nattalam,Kanyakumari -629195.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4678,
+  "Name": "RAMCO Institute of Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "RAMCO Institute of Technology, North Venganallur Village,Krishnapuram Panchayat, Rajapalayam, Virudhunagar-626117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4680,
+  "Name": "AAA College of Engineering and Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "AAA College of Engineering and Technology, Amathur Village,Sivakasi, Virudhunagar-626123.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4686,
+  "Name": "Good Shepherd College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Good Shepherd College of Engineering and Technology,Maruthamparai, Kaliyal Village, Kaliyal, Kanyakumari-629151.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4864,
+  "Name": "V V College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "V V College of Engineering, V.V. Nagar, Arasur Village, IdaichivilaiPost, Sathankulam Taluk, Tuticorin District, Tirunelveli-628656.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4917,
+  "Name": "Sethu Institute of Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "Sethu Institute of Technology (Autonomous), Pulloor, Kariapatti,Virudhunagar-626115.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4925,
+  "Name": "Sun College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Sun College of Engineering and Technology, Udaya Nagar,Ammandivilai & Post, Kadiyapattanam, Kanyakumari-629204.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4927,
+  "Name": "Maria College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Maria College of Engineering and Technology, AttoorPuliyamoodu Junction, Thiruvattar P.O, Attoor, Kanyakumari-629177.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4928,
+  "Name": "Mar Ephraem College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Mar Ephraem College of Engineering and Technology,Malankara Hills, Elavuvillai, Kanyakumari-629171.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4929,
+  "Name": "M.E.T. Engineering College",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "M.E.T. Engineering College, No.13\/142A9\/9,Mogals Garden,Chenbagaramanputhur, Thovalai Taluk, Kanyakumari district,Nagercoil-629304.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4931,
+  "Name": "Grace College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Grace College of Engineering , Chandy Nagar, Mullakkadu,Thoothukudi -628005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4932,
+  "Name": "Immanuel Arasar JJ College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Immanuel Arasar JJ College of Engineering, Edavilagam,Nattalam, Marthandam, Kanyakumari-629195.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4933,
+  "Name": "St. Mother Theresa Engineering College",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "St. Mother Theresa Engineering College, Vagaikulam,Mudivaithanendal Post, Tuticorin District-628102.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4934,
+  "Name": "Holy Cross Engineering College",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Holy Cross Engineering College, 7\/131, Vagaikulam SrivaikuntamExpress Road, Sri Mulakarai, Thannoothu Village, SrivaikuntamTaluk, Thoothukudi-628851.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4937,
+  "Name": "A.R College of Engineering and Technology",
+  "District": "TENKASI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "A.R College of Engineering and Technology, Kadayam -Alangulam Road, Near Railway Station, Kadayam,Therkkumadathur, Tirunelveli-627423.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4938,
+  "Name": "Sivaji College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Sivaji College of Engineering and Technology, Manivilai Post,Kanyakumari -629171.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4941,
+  "Name": "Unnamalai Institute of Technology",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Unnamalai Institute of Technology, Suba Nagar, Ayyaneri Post,Kovilpatti, Thoothukudi District-628502.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4943,
+  "Name": "Satyam College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Satyam College of Engineering and Technology, Satyam Nagar,Kannappannalur, Aralvoimozhi, Kanyakumari District-629301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4944,
+  "Name": "Arunachala College of Engineering for Women",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Arunachala College of Engineering for Women, Thanka Gardens,Manavilai, Vellichanthai, Nagercoil, Kanyakumari District-629203.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4946,
+  "Name": "DMI Engineering College",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "DMI Engineering College, Kumarapuram Road, Aralvaimozhi,Kanyakumari District-629301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4949,
+  "Name": "PSN Institute of Technology and Science",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "PSN Institute of Technology and Science, Melathediyoor,Palayamkottai Taluk, Tirunelveli-627152.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4952,
+  "Name": "C.S.I. Institute of Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "C.S.I. Institute of Technology, Thovalai & PO, KanyakumariDistrict, Nagercoil-629302.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4953,
+  "Name": "Cape Institute of Technology",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Cape Institute of Technology, Rajakrishnapuram Post,Radhapuram Taluk, Levengipuram, Tirunelvei-627114.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4954,
+  "Name": "Dr Sivanthi aditanar College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Dr Sivanthi aditanar College of Engineering, Tirunelveli Road,Tiruchendur, Thoothukudi-628215.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4955,
+  "Name": "Francis Xavier Engineering College",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "Francis Xavier Engineering College (Autonomous), 103 G2, ByPass Road, Vannarpettai, Tirunelveli-627003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4956,
+  "Name": "Jayamatha Engineering College",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Jayamatha Engineering College, Thirurajapuram Muppandal,Aralvaimozhi, Kanyakumari-629301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4957,
+  "Name": "Jayaraj Annapackiam CSI College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Jayaraj Annapackiam CSI College of Engineering, MargoschisNagar, Nazareth, Thoothukudi District-628617.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4959,
+  "Name": "Kamaraj College of Engineering and Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "Kamaraj College of Engineering and Technology (Autonomous),S.P.G.C.Nagar Post Box12, K.Vellakulam, Virudhunagar-626001.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4960,
+  "Name": "Mepco Schlenk Engineering College",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Mepco Schlenk Engineering College (Autonomous),Sivakasi,Mepco Engineering College Post,Virudhunagar District-626005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4961,
+  "Name": "Nellai College of Engineering",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Nellai College of Engineering , Maruthakulam P.O, NanguneriTaluk, Tirunelveli-627151.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4962,
+  "Name": "National Engineering College",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "NIRF": "151-200",
+  "Governance": "Autonomous",
+  "Full Data": "National Engineering College (Autonomous), K.R. Nagar,Nalattinputhur, Kovilpatti, Tuticorin District-628503.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4964,
+  "Name": "PSN College of Engineering and Technology Melathediyoor",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "PSN College of Engineering and  Technology (Autonomous)Melathediyoor  Tirunelveli-627 152",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4965,
+  "Name": "P.S.R. Engineering College",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "P.S.R. Engineering College (Autonomous), Appayanaickenpatty,Sevalpatty, Sivakasi, Virudhunagar District -626140.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4966,
+  "Name": "PET Engineering College",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "PET Engineering College, Thiruchendur Road, Vallioor,Tirunelveli -627117.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4967,
+  "Name": "S. Veerasamy Chettiar College of Engineering and Technology",
+  "District": "TENKASI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "S. Veerasamy Chettiar College of Engineering and Technology,S.V.Nagar, Puliangudi (Post), Sivagiri (Taluk), Tirunelveli District-627855.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4968,
+  "Name": "Sardar Raja College of Engineering",
+  "District": "TENKASI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Sardar Raja College of Engineering, Raja Nagar, Alangulam,Tirunelveli Distict-627808.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4969,
+  "Name": "SCAD College of Engineering and Technology",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "SCAD College of Engineering and Technology, Scad Nagar,Cheranmahadevi, Tirunelveli-627414.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4970,
+  "Name": "Sree Sowdambika College of Engineering",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Sree Sowdambika College of Engineering, Chettikurichi,Aruppukottai, Virudhunagar-626134.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4971,
+  "Name": "St. Xavier's Catholic College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "Autonomous",
+  "Full Data": "St. Xavier's Catholic College of Engineering (Autonomous),Chunkankadai, Kanyakumari District, Nagercoil-629003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4974,
+  "Name": "Government College of Engineering",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering  Tirunelveli District 627007",
+  "Type": "Government"
+ },
+ {
+  "College Code": 4975,
+  "Name": "Dr G.U. Pope College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Dr G.U. Pope College of Engineering, Pope Nagar, Sawyerpuram,Thoothukudi-628251.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4976,
+  "Name": "Infant Jesus College of Engineering",
+  "District": "TUTICORIN",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Infant Jesus College of Engineering, Kamarajar Nagar, Tirunelveli-Thoothukudi Highway (NH-7A), Keelavallanadu Village,Ellanayakkan Patti Post, Srivaikundam Taluk, ThoothukudiDistrict-628851.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4977,
+  "Name": "Narayanaguru College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Narayanaguru College of Engineering, Chittadavu,Manjalumoodu, Vilavancode Taluk, Kuzhithurai, KanyakumariDistrict-629151.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4978,
+  "Name": "Udaya School of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Udaya School of Engineering, Udaya Nagar, VellamadiJunction,Ammandivilai Post, Kanyakumarai District, Nagercoil-629204.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4979,
+  "Name": "Arul Tharum VPMM College of Engineering and Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Arul Tharum VPMM College of Engineering and Technology,V.P.M. Nagar, Krishnankovil, Srivilliputur, Virudhunagar-626190.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4980,
+  "Name": "Einstein College of Engineering",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Einstein College of Engineering, Sir.C.V.Raman Nagar,Seethaparpanallur, Tirunelveli-627012.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4981,
+  "Name": "Ponjesly College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Ponjesly College of Engineering, Near Parvathipuram, Alamparai,Veturnimadam Post, Nagercoil-629003.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4982,
+  "Name": "Vins Christian College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Vins Christian College of Engineering, Vins Nagar, Chunkankadai,Nagercoil, Kanyakumari-629807.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4983,
+  "Name": "Lord Jegannath College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Lord Jegannath College of Engineering and Technology, PSNNagar, Ramanathichanputhur, Marungoor, Kanyakumari District,Nagercoil-629402.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4984,
+  "Name": "Marthandam College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Marthandam College of Engineering and Technology,P.M.Village Road,Kuttakuzhi, Veeyannoor Post, Marthandam,Kanyakumari District-629177.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4986,
+  "Name": "Noorul Islam College of Engineering and Technology",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Noorul Islam College of Engineering and Technology, Punkarai,Thiruvithancode (PO), Kanyakumari-629174.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4989,
+  "Name": "PSN Engineering College",
+  "District": "TIRUNELVELI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "PSN Engineering College, Melathediyoor, Palayamkottai,Tirunelveli-627152.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4992,
+  "Name": "Bethlahem Institute of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Bethlahem Institute of Engineering, Nadutheri, Karungal,Kanyakumari-629157.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4993,
+  "Name": "Loyola Institute of Technology and Science",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Loyola Institute of Technology and Science, P.Bo. No.2, ThovalaiRajavoor Road, Loyola Nagar, Theroor Village, Thovalai,Kanyakumari District-629302.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4994,
+  "Name": "J.P. College of Engineering",
+  "District": "TENKASI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "J.P. College of Engineering, College Road, Ayikudy, Tenkasi Taluk,Tirunelveli District-627852.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4995,
+  "Name": "P.S.R.R College of Engineering",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "P.S.R.R College of Engineering, Appayanaickenpatti, Sevalpatti,Sivakasi, Virudhunagar -626140.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4996,
+  "Name": "Sri Vidya College of Engineering and Technology",
+  "District": "VIRUDHUNAGAR",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Sri Vidya College of Engineering and Technology, Sivakasi MainRoad, P.Kumaralingapuram, Virudhunagar-626005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4998,
+  "Name": "Mahakavi Bharathiyar College of Engineering and Technology",
+  "District": "TENKASI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Mahakavi Bharathiyar College of Engineering and Technology,Kovil Nagar, Vasudevanallur, Sivagiri Taluk, Tirunelveli District -627758.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 4999,
+  "Name": "Annai Vailankanni College of Engineering",
+  "District": "KANYAKUMARI",
+  "Region": "TIRUNELVELI",
+  "Governance": "NIL",
+  "Full Data": "Annai Vailankanni College of Engineering, AVK Nagar,Pothaiyadisalai Pottalkulam, Azhagappapuram PO, KanyakumariDistrict, Nagercoil-629401.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5008,
+  "Name": "Thiagarajar College of Engineering",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "NIRF": "101-150",
+  "Governance": "Autonomous",
+  "Full Data": "Thiagarajar College of Engineering (Autonomous)Tirupparankundram  Madurai District 625015",
+  "Type": "Government Aided"
+ },
+ {
+  "College Code": 5009,
+  "Name": "Government College of Engineering, Melachokkanathapuram",
+  "District": "THENI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Government College of Engineering  MelachokkanathapuramBodinayakkanur  Theni District 625582",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5010,
+  "Name": "Anna University Regional Campus - Madurai",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "University",
+  "Full Data": "Anna University Regional Campus - Madurai  KanyakumariNational Highway  Keelakuilkudi  Madurai District 625019",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5012,
+  "Name": "Central Electrochemical Research Institute CECRI)",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Central Electrochemical Research Institute CECRI)  KaraikudiSivagangai District 630006",
+  "Type": "Central Government"
+ },
+ {
+  "College Code": 5017,
+  "Name": "University College of Engineering, Ramanathapuram",
+  "District": "RAMANATHAPURAM",
+  "Region": "MADURAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Ramanathapuram  PullangudiRamanathapuram District 623513",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5022,
+  "Name": "University College of Engineering, Dindigul",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "University",
+  "Full Data": "University College of Engineering  Dindigul  Mangarai PirivuReddiyarchathiram  Dindigul District 624622",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5502,
+  "Name": "Sri Raajaraajan College of Engineering and Technology",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Sri Raajaraajan College of Engineering and Technology,No.146\/4B1, Amaravathi Village, Amaravathypudhur(Post),Karaikudi Taluk, Sivagangai District-630301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5530,
+  "Name": "SSM Institute of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "SSM Institute of Engineering and Technology, KuttathupattiVillage, Begambur Post, Dindigul Taluk & District-624002.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5532,
+  "Name": "Vaigai College of Engineering",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Vaigai College of Engineering, Therkutheru, Melur Taluk,Madurai-625122.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5533,
+  "Name": "Karaikudi Institute of Technology & Karaikudi Institute of Management",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Karaikudi Institute of Technology & Karaikudi Institute ofManagement, Keeranipatti Village, Thalakkavur Panchayat,Karaikudi, Sivaganga-630307.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5536,
+  "Name": "Mangayarkarasi College of Engineering",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Mangayarkarasi College of Engineering, 7-1-139, 1st Street,Mangayarkarasi Nagar, Paravai, Madurai-625402.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5537,
+  "Name": "Jainee College of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Jainee College of Engineering and Technology, Dindigul-TheniMain Road, (NHB Extn.), Aathupattiprivu, Veerakkal B.P.O.N.Panjampatti Post, Dindigul-624303.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5703,
+  "Name": "Christian College of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Christian College of Engineering and Technology, Near CheckPost, Oddanchatram, Dindigul-624619.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5832,
+  "Name": "N.P.R College of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "Autonomous",
+  "Full Data": "N.P.R College of Engineering and Technology (Autonomous),Punnappatti Village, Uluppakudi, Natham, Dindigul District-624401.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5842,
+  "Name": "SRM Madurai College for Engineering and Technology",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "SRM Madurai College for Engineering and Technology,Pottapalayam Village, Manamadurai Taluk, Sivagangai District-630611.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5851,
+  "Name": "Veerammal Engineering College",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Veerammal Engineering College, PVP Nagar, K.Singrakottai,Dindigul-624708.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5862,
+  "Name": "R V S Educational Trust's Group of Institutions",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "R V S Educational Trust's Group of Institutions, RVS Nagar,N.Paraipatti Post, Dindigul-624005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5865,
+  "Name": "Nadar Saraswathi College of Engineering and Technology",
+  "District": "THENI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Nadar Saraswathi College of Engineering and Technology,Vadapudupatti, Annanji Post, Theni -625531.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5901,
+  "Name": "Alagappa Chettair Government College of Engineering and Technology",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "Autonomous",
+  "Full Data": "Alagappa Chettair Government College of Engineering andTechnology (Autonomous)  Karaikudi  Sivagangai District 630004",
+  "Type": "Government"
+ },
+ {
+  "College Code": 5902,
+  "Name": "Bharath Niketan Engineering College",
+  "District": "THENI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Bharath Niketan Engineering College, Shri Gowri Nagar,Thimmarasanaickanoor, Aundipatti, Theni District-625536.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5904,
+  "Name": "K.L.N.College of Engineering",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "Autonomous",
+  "Full Data": "K.L.N.College of Engineering (Autonomous), Madurai -Nedunkulam Road, Pottapalayam, Sivagangai District-630611.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5907,
+  "Name": "Mohamed Sathak Engineering College",
+  "District": "RAMANATHAPURAM",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Mohamed Sathak Engineering College, Sathak Nagar, East CoastRoad, Pudhu Mayakulam, Kilakarai, Ramanathapuram District-623806.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5910,
+  "Name": "PSNA College of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "NIRF": "201-300",
+  "Governance": "Autonomous",
+  "Full Data": "PSNA College of Engineering and Technology (Autonomous),Kothandaraman Nagar, Muthanampatti (PO), Dindigul-624622.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5911,
+  "Name": "P.T.R. College of Engineering and Technology",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "P.T.R. College of Engineering and Technology, ThanapandiyanNagar, Madurai - Tirumangalam Road, Madurai-625008.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5912,
+  "Name": "Pandian Saraswathi Yadav Engineering College",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Pandian Saraswathi Yadav Engineering College, ArasanoorVillage, Thirumansolai Post, Sivaganagi District-630561.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5913,
+  "Name": "R.V.S. College of Engineering",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "R.V.S. College of Engineering, RVS Nagar, Karur Road,N.Paraipatti Post, Dindigul-624005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5914,
+  "Name": "Solamalai College of Engineering",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Solamalai College of Engineering , S.V Raja Nagar, Veerapanjan,Madurai-625020.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5915,
+  "Name": "SACS M.A.V.M.M. Engineering College",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "SACS M.A.V.M.M. Engineering College, 446, Melur - AlagarkoilRoad, Kidaripatti (PO), Alagarkoil Via, Melur Taluk, Madurai-625301.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5919,
+  "Name": "St. Michael College of Engineering and Technology",
+  "District": "SIVAGANGA",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "St. Michael College of Engineering and Technology, St.Santhiagaper Nagar, Kalayarkoil, Sivaganga District-630551.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5921,
+  "Name": "Syed Ammal Engineering College",
+  "District": "RAMANATHAPURAM",
+  "Region": "MADURAI",
+  "Governance": "Autonomous",
+  "Full Data": "Syed Ammal Engineering College (Autonomous), Dr.E.M.Abdullah Campus, Lanthai, Achunthanvayal Post,Ramanathapuram-623502.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5924,
+  "Name": "Ganapathy Chettiar College of Engineering and Technology",
+  "District": "RAMANATHAPURAM",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Ganapathy Chettiar College of Engineering and Technology,Melakavanur (PO), Paramakudi, Ramanathapuram District-623706.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5930,
+  "Name": "SBM College of Engineering and Technology",
+  "District": "DINDIGUL",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "SBM College of Engineering and Technology, SBM Nagar,Thamaraipadi(PO), Trichy Road, Dindigul-624005.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5935,
+  "Name": "Fatima Michael College of Engineering and Technology",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Fatima Michael College of Engineering and Technology,Senkottai Village, Kalimangalam Panchayat,Sivaganga MainRoad, Madurai-625020.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5942,
+  "Name": "Ultra College of Engineering and Technology",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Ultra College of Engineering and Technology , 69\/1, Ultra Nagar,Kodikulam I Bit, Madurai - Chennai Highway, Madurai-625104.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5986,
+  "Name": "Velammal College of Engineering and Technology",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "Autonomous",
+  "Full Data": "Velammal College of Engineering and Technology(Autonomous), Velammal Nagar, Viraganoor, Madurai -625009.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5988,
+  "Name": "Theni Kammavar Sangam College of Technology",
+  "District": "THENI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Theni Kammavar Sangam College of Technology, Theni Mainroad, Koduvilarpatti (PO), Veerapandi(Via), Theni District-625534.",
+  "Type": "Private"
+ },
+ {
+  "College Code": 5990,
+  "Name": "Latha Mathavan Engineering College",
+  "District": "MADURAI",
+  "Region": "MADURAI",
+  "Governance": "NIL",
+  "Full Data": "Latha Mathavan Engineering College, Latha Mathavan Nagar,Kidaripatti, Melur Taluk, Madurai-625301.",
+  "Type": "Private"
+ }
+]

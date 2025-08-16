@@ -1,0 +1,232 @@
+[
+    {
+        "Institute Code": "IITM",
+        "Name": "IIT Madras",
+        "Establishment": 1959,
+        "Tier": "Tier-I",
+        "NIRF 2024": 1,
+        "B.Tech Seats": 785,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.iitm.ac.in"
+    },
+    {
+        "Institute Code": "IITD",
+        "Name": "IIT Delhi",
+        "Establishment": 1961,
+        "Tier": "Tier-I",
+        "NIRF 2024": 2,
+        "B.Tech Seats": 782,
+        "B.Tech Programmes": 8,
+        "Website": "https://home.iitd.ac.in"
+    },
+    {
+        "Institute Code": "IITB",
+        "Name": "IIT Bombay",
+        "Establishment": 1958,
+        "Tier": "Tier-I",
+        "NIRF 2024": 3,
+        "B.Tech Seats": 785,
+        "B.Tech Programmes": 9,
+        "Website": "https://www.iitb.ac.in"
+    },
+    {
+        "Institute Code": "IITK",
+        "Name": "IIT Kanpur",
+        "Establishment": 1959,
+        "Tier": "Tier-I",
+        "NIRF 2024": 4,
+        "B.Tech Seats": 600,
+        "B.Tech Programmes": 7,
+        "Website": "https://www.iitk.ac.in"
+    },
+    {
+        "Institute Code": "IITKGP",
+        "Name": "IIT Kharagpur",
+        "Establishment": 1951,
+        "Tier": "Tier-I",
+        "NIRF 2024": 5,
+        "B.Tech Seats": 1100,
+        "B.Tech Programmes": 11,
+        "Website": "https://www.iitkgp.ac.in"
+    },
+    {
+        "Institute Code": "IITR",
+        "Name": "IIT Roorkee",
+        "Establishment": 1847,
+        "Tier": "Tier-I",
+        "NIRF 2024": 6,
+        "B.Tech Seats": 700,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.iitr.ac.in"
+    },
+    {
+        "Institute Code": "IITG",
+        "Name": "IIT Guwahati",
+        "Establishment": 1994,
+        "Tier": "Tier-II",
+        "NIRF 2024": 7,
+        "B.Tech Seats": 600,
+        "B.Tech Programmes": 7,
+        "Website": "https://www.iitg.ac.in"
+    },
+    {
+        "Institute Code": "IITH",
+        "Name": "IIT Hyderabad",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 8,
+        "B.Tech Seats": 500,
+        "B.Tech Programmes": 6,
+        "Website": "https://www.iith.ac.in"
+    },
+    {
+        "Institute Code": "IITBHU",
+        "Name": "IIT BHU",
+        "Establishment": 1919,
+        "Tier": "Tier-I",
+        "NIRF 2024": 10,
+        "B.Tech Seats": 650,
+        "B.Tech Programmes": 8,
+        "Website": "https://www.iitbhu.ac.in"
+    },
+    {
+        "Institute Code": "IITISM",
+        "Name": "IIT ISM Dhanbad",
+        "Establishment": 1926,
+        "Tier": "Tier-I",
+        "NIRF 2024": 15,
+        "B.Tech Seats": 500,
+        "B.Tech Programmes": 6,
+        "Website": "https://www.iitism.ac.in"
+    },
+    {
+        "Institute Code": "IITI",
+        "Name": "IIT Indore",
+        "Establishment": 2009,
+        "Tier": "Tier-III",
+        "NIRF 2024": 16,
+        "B.Tech Seats": 400,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.iiti.ac.in"
+    },
+    {
+        "Institute Code": "IITGN",
+        "Name": "IIT Gandhinagar",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 18,
+        "B.Tech Seats": 350,
+        "B.Tech Programmes": 4,
+        "Website": "https://www.iitgn.ac.in"
+    },
+    {
+        "Institute Code": "IITRPR",
+        "Name": "IIT Ropar",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 22,
+        "B.Tech Seats": 350,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.iitrpr.ac.in"
+    },
+    {
+        "Institute Code": "IITJ",
+        "Name": "IIT Jodhpur",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 28,
+        "B.Tech Seats": 300,
+        "B.Tech Programmes": 4,
+        "Website": "https://www.iitj.ac.in"
+    },
+    {
+        "Institute Code": "IITP",
+        "Name": "IIT Patna",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 34,
+        "B.Tech Seats": 250,
+        "B.Tech Programmes": 4,
+        "Website": "https://www.iitp.ac.in"
+    },
+    {
+        "Institute Code": "IITBBS",
+        "Name": "IIT Bhubaneswar",
+        "Establishment": 2008,
+        "Tier": "Tier-III",
+        "NIRF 2024": 54,
+        "B.Tech Seats": 300,
+        "B.Tech Programmes": 5,
+        "Website": "https://www.iitbbs.ac.in"
+    },
+    {
+        "Institute Code": "IITT",
+        "Name": "IIT Tirupati",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": 61,
+        "B.Tech Seats": 200,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.iittp.ac.in"
+    },
+    {
+        "Institute Code": "IITJM",
+        "Name": "IIT Jammu",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": 62,
+        "B.Tech Seats": 180,
+        "B.Tech Programmes": 3,
+        "Website": "https://iitjammu.ac.in"
+    },
+    {
+        "Institute Code": "IITPKD",
+        "Name": "IIT Palakkad",
+        "Establishment": 2015,
+        "Tier": "Tier-IV",
+        "NIRF 2024": 64,
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 3,
+        "Website": "https://iitpkd.ac.in"
+    },
+    {
+        "Institute Code": "IITDH",
+        "Name": "IIT Dharwad",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.iitdh.ac.in"
+    },
+    {
+        "Institute Code": "IITBH",
+        "Name": "IIT Bhilai",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": 73,
+        "B.Tech Seats": 120,
+        "B.Tech Programmes": 3,
+        "Website": "https://www.iitbhilai.ac.in"
+    },
+    {
+        "Institute Code": "IITMD",
+        "Name": "IIT Mandi",
+        "Establishment": 2009,
+        "Tier": "Tier-III",
+        "NIRF 2024": 31,
+        "B.Tech Seats": 200,
+        "B.Tech Programmes": 3,
+        "Website": "https://iitmandi.ac.in"
+    },
+    {
+        "Institute Code": "IITGOA",
+        "Name": "IIT Goa",
+        "Establishment": 2016,
+        "Tier": "Tier-IV",
+        "NIRF 2024": "NA",
+        "B.Tech Seats": 150,
+        "B.Tech Programmes": 4,
+        "Website": "https://www.iitgoa.ac.in"
+    }
+]
