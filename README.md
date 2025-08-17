@@ -1,73 +1,93 @@
-# Welcome to your Lovable project
+# TNEA College Info Portal
 
-## Project info
+A React-based web application for exploring TNEA college information. This portal fetches and displays detailed data about colleges and their courses, including seat matrix, admissions, and placements, using a Python backend powered by the Gemini AI API and a Supabase database.
 
-**URL**: https://lovable.dev/projects/375fef2f-6f02-4f46-84aa-3b2416e0df43
+## Features
 
-## How can I edit this code?
+- **Dynamic College Data:** Fetches and displays comprehensive college information. If the data isn't in the database, the backend uses the Gemini AI API to generate it.  
+- **Interactive UI:** A clean, modern user interface built with React and Tailwind CSS.  
+- **Tabbed Navigation:** Easily switch between different sections of a college's profile (About, Courses, Admissions, etc.).  
+- **Courses Section:** Lists all courses offered, categorized for easy navigation.  
+- **Seat Matrix Modal:** Displays the seat distribution for each course in a convenient pop-up modal.  
+- **Responsive Design:** The layout adapts to various screen sizes, from desktop to mobile.  
 
-There are several ways of editing your application.
+## Technologies Used
 
-**Use Lovable**
+- **Frontend:** React, Tailwind CSS, Lucide-React, React-Icons  
+- **Backend:** Flask (Python), Flask-CORS  
+- **Database:** Supabase  
+- **AI:** Google Gemini Pro API  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/375fef2f-6f02-4f46-84aa-3b2416e0df43) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+To run this project, you need to set up both the frontend and backend.
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Node.js and npm (for the frontend)  
+- Python 3.x and pip (for the backend)  
+- A Supabase account with a `tneacolleges` table configured  
+- A Google Gemini API Key  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 1. Backend Setup
 
-Follow these steps:
+1. Navigate to the backend directory.  
+2. Install the required Python packages:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```bash
+pip install -r requirements.txt
+Set up your environment variables. Create a .env file with the following:
 ```
+ini
+Copy
+Edit
+SUPABASE_URL=your_supabase_url
+SUPABASE_KEY=your_supabase_anon_key
+GEMINI_API_KEY=your_gemini_api_key
+Run the Flask server:
 
-**Edit a file directly in GitHub**
+bash
+Copy
+Edit
+flask run
+The backend will run on http://localhost:5000.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+2. Frontend Setup
+Navigate to the frontend directory.
 
-**Use GitHub Codespaces**
+Install the npm packages:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+bash
+Copy
+Edit
+npm install
+Start the React development server:
 
-## What technologies are used for this project?
+bash
+Copy
+Edit
+npm start
+The frontend will run on http://localhost:3000.
 
-This project is built with:
+Folder Structure
+bash
+Copy
+Edit
+```bash
+.
+├── backend/
+│   ├── tnea.py           # Flask backend with Supabase and Gemini integration
+│   └── requirements.txt  # Python dependencies
+├── src/
+│   ├── components/
+│   │   └── TneaLayout.tsx  # Main React component with all sections
+│   └── App.js            # Main application file
+├── package.json          # Frontend dependencies
+├── tailwind.config.js    # Tailwind CSS configuration
+└── README.md
+```
+Contribution
+Feel free to contribute by opening issues or submitting pull requests.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/375fef2f-6f02-4f46-84aa-3b2416e0df43) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+License
+This project is licensed under the MIT License.
