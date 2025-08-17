@@ -20,19 +20,35 @@ import Exams from "./pages/Exams";
 import ExamsLayout from "./components/ExamsLayout";
 import TNEA from "./pages/TNEA";
 import React, { useState, useEffect } from 'react';
+import TneaLayout from "./components/TneaLayout";
 
 const queryClient = new QueryClient();
 
-// The layout component handles rendering the NavBar, main content, and Footer.
 const AppLayout = () => {
   const location = useLocation();
   const [isFullScreen, setIsFullScreen] = useState(false);
 
-  // Define the paths where the NavBar and Footer should be visible
-  const navigationPaths = ["/", "/view", "/results", "/analytics", "/dashboard", "/about", "/assist", "/josaa", "/exams", "/institutes", "/tnea","/exam"];
+  // Define regex patterns for the paths where NavBar and Footer should be visible
+  const navigationPatterns = [
+    /^\/$/,                 // Home
+    /^\/view$/,             // View
+    /^\/results$/,          // Results
+    /^\/analytics$/,        // Analytics
+    /^\/dashboard$/,        // Dashboard
+    /^\/about$/,            // About
+    /^\/assist$/,           // ChatAssist
+    /^\/josaa$/,            // Josaa
+    /^\/institutes$/,       // Institutes
+    /^\/exams$/,            // Exams
+    /^\/tnea$/,             // TNEA
+    /^\/exam\/[^/]+$/,
+        /^\/tnea-colleges$/,          // Dynamic: /exam/:examName
+  ];
 
-  // Check if the current path is in the list of allowed paths and not in full screen mode
-  const shouldShowLayout = navigationPaths.includes(location.pathname) && !isFullScreen;
+  // Check if the current path matches any allowed pattern and not in full screen mode
+  const shouldShowLayout = navigationPatterns.some((pattern) =>
+    pattern.test(location.pathname)
+  ) && !isFullScreen;
 
   // This function is passed to the TNEA component to control the full-screen state
   const handleFullScreenChange = (newIsFullScreenState: boolean) => {
@@ -46,7 +62,6 @@ const AppLayout = () => {
     } else {
       document.body.classList.remove('overflow-hidden');
     }
-    // Cleanup function to remove the class when the component unmounts
     return () => {
       document.body.classList.remove('overflow-hidden');
     };
@@ -54,7 +69,6 @@ const AppLayout = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* The NavBar component now contains its own logic for fixed vs. scrollable headers */}
       {shouldShowLayout && <NavBar />}
       <main className="flex-1">
         <Routes>
@@ -69,11 +83,11 @@ const AppLayout = () => {
           <Route path="/institutes" element={<InstitutesLayout />} />
           <Route path="/exams" element={<Exams />} />
           <Route path="/tnea" element={<TNEA onFullScreenChange={handleFullScreenChange} />} />
-          <Route path="/exam" element={<ExamsLayout />} />
+          <Route path="/exam/:examName" element={<ExamsLayout />} />
+           <Route path="/tnea-colleges" element={<TneaLayout />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
-      {/* Conditionally render the Footer */}
       {shouldShowLayout && <Footer />}
     </div>
   );

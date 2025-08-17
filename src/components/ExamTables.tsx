@@ -1,6 +1,6 @@
 // src/components/ExamTables.tsx
 import React from 'react';
-import { useNavigate } from 'react-router-dom'; // Import useNavigate
+import { useNavigate } from 'react-router-dom';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 
 interface TableProps {
@@ -11,7 +11,7 @@ interface TableProps {
 }
 
 const ExamTables: React.FC<TableProps> = ({ data, headers, onSort, sortConfig }) => {
-  const navigate = useNavigate(); // Initialize the navigate hook
+  const navigate = useNavigate();
 
   if (!data || data.length === 0) {
     return (
@@ -21,9 +21,9 @@ const ExamTables: React.FC<TableProps> = ({ data, headers, onSort, sortConfig })
     );
   }
 
-  const handleRowClick = () => {
-    // Navigate to the '/exam' page
-    navigate('/exam');
+  const handleRowClick = (examName: string) => {
+    // Navigate to the '/exam' page with the exam name as a URL parameter
+    navigate(`/exam/${examName}`);
   };
 
   const getCellData = (row: Record<string, any>, header: string) => {
@@ -59,7 +59,7 @@ const ExamTables: React.FC<TableProps> = ({ data, headers, onSort, sortConfig })
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-500 hover:underline"
-            onClick={(e) => e.stopPropagation()} // Prevent row click from firing when clicking the link
+            onClick={(e) => e.stopPropagation()}
           >
             {row['Official Website']}
           </a>
@@ -102,10 +102,10 @@ const ExamTables: React.FC<TableProps> = ({ data, headers, onSort, sortConfig })
           {data.map((row, index) => (
             <tr
               key={index}
-              onClick={handleRowClick} // Add the onClick handler here
+              onClick={() => handleRowClick(row.Name)}
               className={`${
                 index % 2 === 0 ? 'bg-background' : 'bg-secondary'
-              } hover:bg-secondary/70 transition-colors cursor-pointer`} // Added cursor-pointer
+              } hover:bg-secondary/70 transition-colors cursor-pointer`}
             >
               {headers.map((header, colIndex) => (
                 <td key={colIndex} className="px-4 py-2 text-sm text-foreground">

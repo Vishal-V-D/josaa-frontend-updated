@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowUp, ArrowDown, ArrowDownUp } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
-// The data structure for the TNEA colleges
 interface TNEACollege {
   "College Code": number;
   "Name": string;
@@ -11,7 +11,6 @@ interface TNEACollege {
   "Governance": string;
   "Full Data": string;
   "Type": string;
-   // NIRF can be a number or a string like "101-150"
 }
 
 interface TableProps {
@@ -22,6 +21,8 @@ interface TableProps {
 }
 
 const TNEATable: React.FC<TableProps> = ({ data, headers, onSort, sortConfig }) => {
+  const navigate = useNavigate();
+
   if (!data || data.length === 0) {
     return (
       <div className="p-8 text-center text-muted-foreground">
@@ -37,14 +38,18 @@ const TNEATable: React.FC<TableProps> = ({ data, headers, onSort, sortConfig }) 
       }
       return <ArrowDown size={16} className="ml-2 inline opacity-80" />;
     }
-    return <ArrowDownUp size={16} className="ml-2 inline opacity-80" />;
+    return <ArrowDownUp size={16} className="ml-2 inline opacity-40" />;
+  };
+
+  const onRowClick = (collegeName: string) => {
+    navigate('/tnea-colleges', { state: { collegeName } });
   };
 
   return (
-    <div className="overflow-x-auto rounded-lg border border-border shadow-elegant transition-smooth bg-card">
-      <table className="min-w-full table-auto border-separate border-spacing-0">
-        <thead>
-          <tr className="bg-secondary">
+    <div className="overflow-x-auto rounded-xl shadow-lg border border-border">
+      <table className="min-w-full divide-y divide-border">
+        <thead className="bg-secondary">
+          <tr>
             <th className="px-4 py-3 text-center text-sm font-semibold text-foreground/80 rounded-tl-lg">
               S.No
             </th>
@@ -67,7 +72,8 @@ const TNEATable: React.FC<TableProps> = ({ data, headers, onSort, sortConfig }) 
           {data.map((row, index) => (
             <tr
               key={index}
-              className={`${index % 2 === 0 ? 'bg-background' : 'bg-secondary'} hover:bg-secondary/70 transition-colors`}
+              className={`${index % 2 === 0 ? 'bg-background' : 'bg-secondary'} hover:bg-primary/20 transition-colors cursor-pointer`}
+              onClick={() => onRowClick(row.Name)}
             >
               <td className="px-4 py-2 text-center text-sm text-foreground">
                 {index + 1}
